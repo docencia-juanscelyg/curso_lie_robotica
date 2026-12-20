@@ -1,5 +1,7 @@
 # Fase 3 — Ejercicios
 
+[Índice de la fase](teoria.md) · [Soluciones →](soluciones.md)
+
 > **Convenciones:** las de la Fase 1 (Solà et al., 2018): $X\oplus\delta = X\,\mathrm{Exp}(\delta)$.
 > Tangente de $SE(2)$: $\tau = (\rho_x, \rho_y, \theta)$; de $SE_2(3)$: $\tau = (\rho, \nu, \theta)$
 > (posición, velocidad, rotación), con $X = (R, v, p)$. Errores: $\eta^L = \hat X^{-1}X = \mathrm{Exp}(\delta)$
@@ -12,27 +14,29 @@ Las soluciones están en [soluciones.md](soluciones.md). Las comprobaciones con 
 cada solución están en [`tests/test_soluciones_fase3.py`](../tests/test_soluciones_fase3.py).
 Varios ejercicios usan resultados de las Fases 1 y 2; se indica cuáles en cada enunciado.
 
-| # | Tema | Teoría | Dificultad |
-|---|------|--------|------------|
-| 1 | Gaussiana concentrada a la derecha y a la izquierda | [§0](teoria/00_estimar_en_grupos.md), [§1](teoria/01_eskf.md) | ★ |
-| 2 | Jacobianos de observación en $SE(2)$ | [§2](teoria/02_ekf_se2.md) | ★ |
-| 3 | El NEES y la distribución $\chi^2$ | [§6](teoria/06_consistencia_nees.md) | ★ |
-| 4 | El reset de la covarianza | [§1.4](teoria/01_eskf.md#14-inyección-y-reset) | ★★ |
-| 5 | Sistemas afines en el grupo | [§3.1](teoria/03_sistemas_afines.md#31-definición), [§9.3](teoria/09_se23.md#93-la-cinemática-inercial-es-afín-en-el-grupo) | ★★ |
-| 6 | ESKF y RIEKF son equivalentes en localización | [§2.5](teoria/02_ekf_se2.md#25-un-anticipo-el-riekf-aquí-no-aporta-nada), [§4](teoria/04_iekf.md) | ★★ |
-| 7 | Dinámica del error en tiempo discreto | [§3.4](teoria/03_sistemas_afines.md#34-versión-en-tiempo-discreto) | ★★ |
-| 8 | La propiedad log-lineal | [§3.3](teoria/03_sistemas_afines.md#33-teorema-2-la-propiedad-log-lineal) | ★★★ |
-| 9 | RIEKF-SLAM: observación, observabilidad e inicialización | [§4.4](teoria/04_iekf.md#44-slam-el-grupo-se_1k2) | ★★ |
-| 10 | Por qué el reset rompe la consistencia en SLAM | [§4.5](teoria/04_iekf.md#45-el-reset-puede-romper-la-consistencia) | ★★★ |
-| 11 | Pose graph: jacobianos y libertad de gauge | [§7](teoria/07_minimos_cuadrados.md), [§8](teoria/08_pose_graphs.md) | ★★ |
-| 12 | $SE_2(3)$: exponencial, adjunta y el paso de integración | [§9](teoria/09_se23.md), [§10.2](teoria/10_preintegracion.md#102-preintegración-en-se_23) | ★★ |
-| 13 | Preintegración: covarianza y jacobiano del sesgo | [§10.3–10.4](teoria/10_preintegracion.md#103-propagación-de-la-incertidumbre) | ★★★ |
-| 14 | Lyapunov del filtro complementario | [§11](teoria/11_observadores_so3.md) | ★★★ |
-| 15 | Puente: el uniciclo, no linealizable pero con error lineal | [§5](teoria/05_puente_linealizacion_exacta.md) | ★★★ |
+| # | Tema | Teoría | Dificultad | Solución |
+|---|------|--------|------------|----------|
+| [1](#ej1) | Gaussiana concentrada a la derecha y a la izquierda | [§0](teoria/00_estimar_en_grupos.md), [§1](teoria/01_eskf.md) | ★ | [ver](soluciones.md#ej1) |
+| [2](#ej2) | Jacobianos de observación en $SE(2)$ | [§2](teoria/02_ekf_se2.md) | ★ | [ver](soluciones.md#ej2) |
+| [3](#ej3) | El NEES y la distribución $\chi^2$ | [§6](teoria/06_consistencia_nees.md) | ★ | [ver](soluciones.md#ej3) |
+| [4](#ej4) | El reset de la covarianza | [§1.4](teoria/01_eskf.md#14-inyección-y-reset) | ★★ | [ver](soluciones.md#ej4) |
+| [5](#ej5) | Sistemas afines en el grupo | [§3.1](teoria/03_sistemas_afines.md#31-definición), [§9.3](teoria/09_se23.md#93-la-cinemática-inercial-es-afín-en-el-grupo) | ★★ | [ver](soluciones.md#ej5) |
+| [6](#ej6) | ESKF y RIEKF son equivalentes en localización | [§2.5](teoria/02_ekf_se2.md#25-un-anticipo-el-riekf-aquí-no-aporta-nada), [§4](teoria/04_iekf.md) | ★★ | [ver](soluciones.md#ej6) |
+| [7](#ej7) | Dinámica del error en tiempo discreto | [§3.4](teoria/03_sistemas_afines.md#34-versión-en-tiempo-discreto) | ★★ | [ver](soluciones.md#ej7) |
+| [8](#ej8) | La propiedad log-lineal | [§3.3](teoria/03_sistemas_afines.md#33-teorema-2-la-propiedad-log-lineal) | ★★★ | [ver](soluciones.md#ej8) |
+| [9](#ej9) | RIEKF-SLAM: observación, observabilidad e inicialización | [§4.4](teoria/04_iekf.md#44-slam-el-grupo-se_1k2) | ★★ | [ver](soluciones.md#ej9) |
+| [10](#ej10) | Por qué el reset rompe la consistencia en SLAM | [§4.5](teoria/04_iekf.md#45-el-reset-puede-romper-la-consistencia) | ★★★ | [ver](soluciones.md#ej10) |
+| [11](#ej11) | Pose graph: jacobianos y libertad de gauge | [§7](teoria/07_minimos_cuadrados.md), [§8](teoria/08_pose_graphs.md) | ★★ | [ver](soluciones.md#ej11) |
+| [12](#ej12) | $SE_2(3)$: exponencial, adjunta y el paso de integración | [§9](teoria/09_se23.md), [§10.2](teoria/10_preintegracion.md#102-preintegración-en-se_23) | ★★ | [ver](soluciones.md#ej12) |
+| [13](#ej13) | Preintegración: covarianza y jacobiano del sesgo | [§10.3–10.4](teoria/10_preintegracion.md#103-propagación-de-la-incertidumbre) | ★★★ | [ver](soluciones.md#ej13) |
+| [14](#ej14) | Lyapunov del filtro complementario | [§11](teoria/11_observadores_so3.md) | ★★★ | [ver](soluciones.md#ej14) |
+| [15](#ej15) | Puente: el uniciclo, no linealizable pero con error lineal | [§5](teoria/05_puente_linealizacion_exacta.md) | ★★★ | [ver](soluciones.md#ej15) |
 
 ---
 
-### Ejercicio 1 ★ — Gaussiana concentrada a la derecha y a la izquierda
+### <a id="ej1"></a>Ejercicio 1 ★ — Gaussiana concentrada a la derecha y a la izquierda
+
+[Ver la solución →](soluciones.md#ej1)
 
 Sea $\hat X$ una estimación y $X$ el estado real, escrito de dos formas:
 $X = \hat X\,\mathrm{Exp}(\delta) = \mathrm{Exp}(\xi)\,\hat X$.
@@ -49,7 +53,9 @@ c) En $SE(2)$, con $\hat X = (R, t)$, escribe $\mathrm{Ad}_{\hat X}$ y calcula $
 
 ---
 
-### Ejercicio 2 ★ — Jacobianos de observación en $SE(2)$
+### <a id="ej2"></a>Ejercicio 2 ★ — Jacobianos de observación en $SE(2)$
+
+[Ver la solución →](soluciones.md#ej2)
 
 Un robot en $X = (R, t)$ mide un landmark conocido $\ell$ en su marco: $h(X) = X^{-1}\cdot\ell = R^\top(\ell - t)$.
 
@@ -65,7 +71,9 @@ c) Comprueba que $\frac{\partial h}{\partial x}\,\mathrm{diag}(R, 1) = \frac{\pa
 
 ---
 
-### Ejercicio 3 ★ — El NEES y la distribución $\chi^2$
+### <a id="ej3"></a>Ejercicio 3 ★ — El NEES y la distribución $\chi^2$
+
+[Ver la solución →](soluciones.md#ej3)
 
 a) Si $e\sim\mathcal N(0, P)$ en $\mathbb R^n$, demuestra que $\epsilon = e^\top P^{-1}e\sim\chi^2_n$,
    con $\mathbb E[\epsilon] = n$ y $\mathrm{Var}[\epsilon] = 2n$.
@@ -79,7 +87,9 @@ c) Un filtro declara $P/2$ cuando la covarianza real del error es $P$. ¿Cuánto
 
 ---
 
-### Ejercicio 4 ★★ — El reset de la covarianza
+### <a id="ej4"></a>Ejercicio 4 ★★ — El reset de la covarianza
+
+[Ver la solución →](soluciones.md#ej4)
 
 Tras la corrección del ESKF, el error del estado real respecto al nominal **antiguo** es
 $\delta\sim\mathcal N(\hat\delta, P^+)$, y el nominal pasa a ser $\hat X^+ = \hat X\,\mathrm{Exp}(\hat\delta)$.
@@ -96,7 +106,9 @@ c) Usa $J_r(\tau) = I - \tfrac12\mathrm{ad}_\tau + O(\|\tau\|^2)$ para justifica
 
 ---
 
-### Ejercicio 5 ★★ — Sistemas afines en el grupo
+### <a id="ej5"></a>Ejercicio 5 ★★ — Sistemas afines en el grupo
+
+[Ver la solución →](soluciones.md#ej5)
 
 Un campo $f$ en un grupo matricial es **afín** si $f(XY) = f(X)Y + Xf(Y) - Xf(I)Y$.
 
@@ -114,7 +126,9 @@ d) Contraejemplo: en $SE(2)$, un vehículo cuya velocidad de avance es igual a s
 
 ---
 
-### Ejercicio 6 ★★ — ESKF y RIEKF son equivalentes en localización
+### <a id="ej6"></a>Ejercicio 6 ★★ — ESKF y RIEKF son equivalentes en localización
+
+[Ver la solución →](soluciones.md#ej6)
 
 Localización en $SE(2)$ con odometría $X_{k+1} = X_k\,\mathrm{Exp}(u_k + w_k)$ y landmarks
 conocidos, $y = X^{-1}\cdot\ell + v$. El ESKF usa $\delta$ con covarianza $P_\delta$ y el RIEKF usa
@@ -133,7 +147,9 @@ c) Demuestra que $J_l(\mathrm{Ad}_{\hat X}\hat\delta)\,\mathrm{Ad}_{\hat X} = \m
 
 ---
 
-### Ejercicio 7 ★★ — Dinámica del error en tiempo discreto
+### <a id="ej7"></a>Ejercicio 7 ★★ — Dinámica del error en tiempo discreto
+
+[Ver la solución →](soluciones.md#ej7)
 
 Sea $X_{k+1} = \Gamma_k\,\Phi_k(X_k)\,\Upsilon_k$, con $\Gamma_k$, $\Upsilon_k$ conocidos y $\Phi_k$ un
 automorfismo del grupo, y la misma recursión para $\hat X$.
@@ -150,7 +166,9 @@ c) Particulariza a la odometría y compara con la $F$ del ESKF de [§1.2](teoria
 
 ---
 
-### Ejercicio 8 ★★★ — La propiedad log-lineal
+### <a id="ej8"></a>Ejercicio 8 ★★★ — La propiedad log-lineal
+
+[Ver la solución →](soluciones.md#ej8)
 
 Sea $f$ afín y $g = g^R$ (o $g^L$) la dinámica de su error.
 
@@ -169,7 +187,9 @@ e) Para el sistema no afín del ejercicio 5d, explica por qué falla el argument
 
 ---
 
-### Ejercicio 9 ★★ — RIEKF-SLAM: observación, observabilidad e inicialización
+### <a id="ej9"></a>Ejercicio 9 ★★ — RIEKF-SLAM: observación, observabilidad e inicialización
+
+[Ver la solución →](soluciones.md#ej9)
 
 En $SE_{1+K}(2)$, $X = (R, t, \ell_1, \dots, \ell_K)$, $\xi = (\rho, \rho_1, \dots, \rho_K, \theta)$ y
 $X = \mathrm{Exp}(\xi)\hat X$.
@@ -192,7 +212,9 @@ e) En el EKF clásico, con estado $(t, \ell_1, \dots, \theta)$, escribe la direc
 
 ---
 
-### Ejercicio 10 ★★★ — Por qué el reset rompe la consistencia en SLAM
+### <a id="ej10"></a>Ejercicio 10 ★★★ — Por qué el reset rompe la consistencia en SLAM
+
+[Ver la solución →](soluciones.md#ej10)
 
 Sea $U = \mathrm{span}\{u_A, u_B\}$ el subespacio no observable del ejercicio 9.
 
@@ -208,7 +230,9 @@ c) Con $J_l(\hat\xi) = I + \tfrac12\mathrm{ad}_{\hat\xi} + \dots$, explica qué 
 
 ---
 
-### Ejercicio 11 ★★ — Pose graph: jacobianos y libertad de gauge
+### <a id="ej11"></a>Ejercicio 11 ★★ — Pose graph: jacobianos y libertad de gauge
+
+[Ver la solución →](soluciones.md#ej11)
 
 Sea $r = \mathrm{Log}(Z^{-1}X_i^{-1}X_j)$.
 
@@ -225,7 +249,9 @@ d) Sin cierres de lazo (una cadena de odometría), ¿cuál es el óptimo y cuán
 
 ---
 
-### Ejercicio 12 ★★ — $SE_2(3)$: exponencial, adjunta y el paso de integración
+### <a id="ej12"></a>Ejercicio 12 ★★ — $SE_2(3)$: exponencial, adjunta y el paso de integración
+
+[Ver la solución →](soluciones.md#ej12)
 
 a) A partir de la serie de $\exp(\tau^\wedge)$ y de la estructura por bloques de $\tau^\wedge$,
    demuestra $\mathrm{Exp}(\tau) = (\mathrm{Exp}\,\theta,\ J_l(\theta)\nu,\ J_l(\theta)\rho)$ (usa la
@@ -243,7 +269,9 @@ d) Demuestra $\Gamma_s\,\Phi_s(\Gamma_t) = \Gamma_{s+t}$ y deduce, para dos paso
 
 ---
 
-### Ejercicio 13 ★★★ — Preintegración: covarianza y jacobiano del sesgo
+### <a id="ej13"></a>Ejercicio 13 ★★★ — Preintegración: covarianza y jacobiano del sesgo
+
+[Ver la solución →](soluciones.md#ej13)
 
 a) Escribe la medida ruidosa como $\Upsilon(\omega + \eta_g, a + \eta_a) = \hat\Upsilon\,\mathrm{Exp}(B\eta)$ y
    deduce la matriz $B$ de [§10.3](teoria/10_preintegracion.md#103-propagación-de-la-incertidumbre).
@@ -259,7 +287,9 @@ d) Desarrolla el bloque de rotación respecto al sesgo del giróscopo y comprueb
 
 ---
 
-### Ejercicio 14 ★★★ — Lyapunov del filtro complementario
+### <a id="ej14"></a>Ejercicio 14 ★★★ — Lyapunov del filtro complementario
+
+[Ver la solución →](soluciones.md#ej14)
 
 Filtro pasivo: $\dot{\hat R} = \hat R(\Omega_y - \hat b + k_P\omega)^\wedge$, $\dot{\hat b} = -k_I\omega$,
 $\omega = \mathrm{vex}(P_a(\tilde R))$, $\tilde R = \hat R^\top R$, con $\Omega_y = \Omega + b$ y $\dot R = R\Omega^\wedge$.
@@ -277,7 +307,9 @@ d) Demuestra $v\times\hat v = 2\,\mathrm{vex}\big(P_a(\hat R^\top v_0v_0^\top R)
 
 ---
 
-### Ejercicio 15 ★★★ — Puente: el uniciclo, no linealizable pero con error lineal
+### <a id="ej15"></a>Ejercicio 15 ★★★ — Puente: el uniciclo, no linealizable pero con error lineal
+
+[Ver la solución →](soluciones.md#ej15)
 
 El uniciclo $\dot x = v\cos\theta$, $\dot y = v\sin\theta$, $\dot\theta = \omega$, con
 $g_1 = (\cos\theta, \sin\theta, 0)$ y $g_2 = (0, 0, 1)$.
@@ -298,3 +330,7 @@ d) Escribe $-\mathrm{ad}_u$ y localiza el término que acopla el error de rumbo 
 
 e) Discute: ¿por qué la no involutividad impide la linealización exacta del control, pero no impide
    que el error de estimación sea lineal?
+
+---
+
+[Índice de la fase](teoria.md) · [Soluciones →](soluciones.md)

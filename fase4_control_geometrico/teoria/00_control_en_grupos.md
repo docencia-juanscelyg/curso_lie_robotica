@@ -1,6 +1,6 @@
 # 0. Controlar en un grupo de Lie
 
-[Índice](../teoria.md) · [1. Funciones de error en SO(3) y SE(3) →](01_funciones_error.md)
+[← Fase 3 · 13. Lecturas](../../fase3_localizacion/teoria/13_lecturas.md) · [Índice](../teoria.md) · [1. Funciones de error en SO(3) y SE(3) →](01_funciones_error.md)
 
 > **Fase 4 · Control geométrico.** Perturbación por la derecha, $X\oplus\tau = X\,\mathrm{Exp}(\tau)$. Tangente: $SE(2)$ $(\rho_x, \rho_y, \theta)$; $SE(3)$ $(\rho, \theta)$. Eje $z$ del mundo hacia arriba (empuje $+fRe_3$, gravedad $-mge_3$). Corchete de Isidori, $[f,g] = \tfrac{\partial g}{\partial q}f - \tfrac{\partial f}{\partial q}g$. [Convenciones completas](../teoria.md#convenciones).
 
@@ -58,4 +58,4 @@ que es un sistema sin deriva y a la vez un sistema invariante en $SE(2)$.*
 
 ---
 
-[Índice](../teoria.md) · [1. Funciones de error en SO(3) y SE(3) →](01_funciones_error.md)
+[← Fase 3 · 13. Lecturas](../../fase3_localizacion/teoria/13_lecturas.md) · [Índice](../teoria.md) · [1. Funciones de error en SO(3) y SE(3) →](01_funciones_error.md)

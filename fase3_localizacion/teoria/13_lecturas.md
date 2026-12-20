@@ -1,6 +1,6 @@
 # 13. Lecturas
 
-[← 12. Formulario](12_formulario.md) · [Índice](../teoria.md)
+[← 12. Formulario](12_formulario.md) · [Índice](../teoria.md) · [Fase 4 · 0. Controlar en un grupo de Lie →](../../fase4_control_geometrico/teoria/00_control_en_grupos.md)
 
 > **Fase 3 · Localización.** Perturbación por la derecha por defecto, $X = \hat X\oplus\delta = \hat X\,\mathrm{Exp}(\delta)$; el RIEKF usa la izquierda, $X = \mathrm{Exp}(\xi)\,\hat X$. Tangente: $SE(2)$ $(\rho_x, \rho_y, \theta)$; $SE(3)$ $(\rho, \theta)$; $SE_2(3)$ $(\rho, \nu, \theta)$. [Convenciones completas](../teoria.md#convenciones).
 
@@ -36,4 +36,4 @@ grupo.
 
 ---
 
-[← 12. Formulario](12_formulario.md) · [Índice](../teoria.md)
+[← 12. Formulario](12_formulario.md) · [Índice](../teoria.md) · [Fase 4 · 0. Controlar en un grupo de Lie →](../../fase4_control_geometrico/teoria/00_control_en_grupos.md)

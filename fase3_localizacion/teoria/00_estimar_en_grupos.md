@@ -1,6 +1,6 @@
 # 0. Estimar en un grupo de Lie
 
-[Índice](../teoria.md) · [1. El error-state EKF en la variedad →](01_eskf.md)
+[← Fase 2 · 10. Lecturas](../../fase2_cinematica_screw/teoria/10_lecturas.md) · [Índice](../teoria.md) · [1. El error-state EKF en la variedad →](01_eskf.md)
 
 > **Fase 3 · Localización.** Perturbación por la derecha por defecto, $X = \hat X\oplus\delta = \hat X\,\mathrm{Exp}(\delta)$; el RIEKF usa la izquierda, $X = \mathrm{Exp}(\xi)\,\hat X$. Tangente: $SE(2)$ $(\rho_x, \rho_y, \theta)$; $SE(3)$ $(\rho, \theta)$; $SE_2(3)$ $(\rho, \nu, \theta)$. [Convenciones completas](../teoria.md#convenciones).
 
@@ -72,4 +72,4 @@ qué el IEKF y la preintegración propagan el error sin aproximación.*
 
 ---
 
-[Índice](../teoria.md) · [1. El error-state EKF en la variedad →](01_eskf.md)
+[← Fase 2 · 10. Lecturas](../../fase2_cinematica_screw/teoria/10_lecturas.md) · [Índice](../teoria.md) · [1. El error-state EKF en la variedad →](01_eskf.md)

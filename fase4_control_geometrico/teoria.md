@@ -1,5 +1,7 @@
 # Fase 4 — Control geométrico
 
+[← Fase 3 — Localización](../fase3_localizacion/teoria.md) · [Mapa del curso](../README.md#mapa-del-curso)
+
 Esta fase diseña controladores que respetan la geometría del grupo y cierra el círculo con el
 álgebra de Lie de campos vectoriales. En la primera parte el estado es un sólido rígido en $SO(3)$
 o $SE(3)$, y el resultado central es el controlador de seguimiento de un cuadrotor de Lee, Leok y
@@ -61,3 +63,7 @@ pixi run python fase4_control_geometrico/figuras/generar_figuras.py
 
 El script es determinista. Las figuras de resultados usan las mismas simulaciones que los
 notebooks, con horizontes más cortos.
+
+---
+
+[← Fase 3 — Localización](../fase3_localizacion/teoria.md) · [Mapa del curso](../README.md#mapa-del-curso)

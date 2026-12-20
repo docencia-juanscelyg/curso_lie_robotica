@@ -1,5 +1,7 @@
 # Fase 1 — Grupos de Lie «para ingenieros»
 
+[Mapa del curso](../README.md#mapa-del-curso) · [Fase 2 — Cinemática y screw theory →](../fase2_cinematica_screw/teoria.md)
+
 La teoría de esta fase está dividida en un archivo por tema dentro de [`teoria/`](teoria/). Cada
 archivo empieza con un recordatorio de las convenciones, incluye sus diagramas y termina con los
 ejercicios y notebooks relacionados. Se recomienda leerlos en orden. Los ejercicios están en
@@ -55,3 +57,7 @@ pixi run python fase1_grupos_de_lie/figuras/generar_figuras.py
 
 El script es determinista (semillas fijas). Si se cambia una fórmula de `lielib`, basta con
 volver a ejecutarlo.
+
+---
+
+[Mapa del curso](../README.md#mapa-del-curso) · [Fase 2 — Cinemática y screw theory →](../fase2_cinematica_screw/teoria.md)

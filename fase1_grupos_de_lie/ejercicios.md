@@ -1,5 +1,7 @@
 # Fase 1 — Ejercicios
 
+[Índice de la fase](teoria.md) · [Soluciones →](soluciones.md)
+
 > **Convenciones:** notación de Solà et al. (2018); perturbación por la derecha,
 > $X\oplus\tau = X\,\mathrm{Exp}(\tau)$. Orden del vector tangente: $SE(2)$:
 > $\tau = (\rho_x, \rho_y, \theta)$; $SE(3)$: $\tau = (\boldsymbol\rho, \boldsymbol\theta)$.
@@ -12,26 +14,28 @@ Las soluciones están en [soluciones.md](soluciones.md). Las comprobaciones con 
 cada solución están en [`tests/test_soluciones_fase1.py`](../tests/test_soluciones_fase1.py).
 Intenta cada ejercicio antes de mirarlas.
 
-| # | Tema | Dificultad |
-|---|------|------------|
-| 1 | Axiomas de grupo de $SO(3)$ y $SE(3)$; $SO(3)$ como variedad | ★ |
-| 2 | $\mathfrak{so}(3)$ y el producto vectorial | ★ |
-| 3 | $SO(2)$ y los ángulos | ★ |
-| 4 | Fórmula de Rodrigues | ★★ |
-| 5 | Exp y Log en $SE(2)$; la matriz $V(\theta)$ | ★★ |
-| 6 | La adjunta en $SE(2)$ y $SE(3)$ | ★★ |
-| 7 | Perturbación local frente a global | ★★ |
-| 8 | Jacobianos de la inversa, la composición y la acción en $SE(2)$ | ★★ |
-| 9 | Propagación de covarianza por $X\oplus\tau$ | ★★ |
-| 10 | Por qué falla la gaussiana en $(x,y,\theta)$ | ★★ |
-| 11 | Jacobiano derecho de $SO(3)$ | ★★★ |
-| 12 | Fórmula BCH | ★★★ |
-| 13 | Puente: corchetes del uniciclo y $\mathfrak{se}(2)$ | ★★★ |
-| 14 | $J_r$ como serie de la adjunta; $J_r$ de $SE(2)$ | ★★★ |
+| # | Tema | Dificultad | Solución |
+|---|------|------------|----------|
+| [1](#ej1) | Axiomas de grupo de $SO(3)$ y $SE(3)$; $SO(3)$ como variedad | ★ | [ver](soluciones.md#ej1) |
+| [2](#ej2) | $\mathfrak{so}(3)$ y el producto vectorial | ★ | [ver](soluciones.md#ej2) |
+| [3](#ej3) | $SO(2)$ y los ángulos | ★ | [ver](soluciones.md#ej3) |
+| [4](#ej4) | Fórmula de Rodrigues | ★★ | [ver](soluciones.md#ej4) |
+| [5](#ej5) | Exp y Log en $SE(2)$; la matriz $V(\theta)$ | ★★ | [ver](soluciones.md#ej5) |
+| [6](#ej6) | La adjunta en $SE(2)$ y $SE(3)$ | ★★ | [ver](soluciones.md#ej6) |
+| [7](#ej7) | Perturbación local frente a global | ★★ | [ver](soluciones.md#ej7) |
+| [8](#ej8) | Jacobianos de la inversa, la composición y la acción en $SE(2)$ | ★★ | [ver](soluciones.md#ej8) |
+| [9](#ej9) | Propagación de covarianza por $X\oplus\tau$ | ★★ | [ver](soluciones.md#ej9) |
+| [10](#ej10) | Por qué falla la gaussiana en $(x,y,\theta)$ | ★★ | [ver](soluciones.md#ej10) |
+| [11](#ej11) | Jacobiano derecho de $SO(3)$ | ★★★ | [ver](soluciones.md#ej11) |
+| [12](#ej12) | Fórmula BCH | ★★★ | [ver](soluciones.md#ej12) |
+| [13](#ej13) | Puente: corchetes del uniciclo y $\mathfrak{se}(2)$ | ★★★ | [ver](soluciones.md#ej13) |
+| [14](#ej14) | $J_r$ como serie de la adjunta; $J_r$ de $SE(2)$ | ★★★ | [ver](soluciones.md#ej14) |
 
 ---
 
-### Ejercicio 1 ★ — Axiomas de grupo y estructura de variedad
+### <a id="ej1"></a>Ejercicio 1 ★ — Axiomas de grupo y estructura de variedad
+
+[Ver la solución →](soluciones.md#ej1)
 
 a) Demuestra que $SO(3) = \{R\in\mathbb{R}^{3\times3} : R^\top R = I,\ \det R = 1\}$ es un grupo con
 el producto de matrices.
@@ -47,7 +51,9 @@ d) ¿Es $SO(3)$ conmutativo? Da un contraejemplo con dos giros de $90^\circ$.
 
 ---
 
-### Ejercicio 2 ★ — $\mathfrak{so}(3)$ y el producto vectorial
+### <a id="ej2"></a>Ejercicio 2 ★ — $\mathfrak{so}(3)$ y el producto vectorial
+
+[Ver la solución →](soluciones.md#ej2)
 
 a) Sea $R(t)$ una curva suave en $SO(3)$ con $R(0) = I$. Demuestra que $\dot R(0)$ es antisimétrica.
 
@@ -61,7 +67,9 @@ d) Deduce que $\mathrm{ad}_{\boldsymbol\omega} = \boldsymbol\omega^\wedge$ en $S
 
 ---
 
-### Ejercicio 3 ★ — $SO(2)$ y los ángulos
+### <a id="ej3"></a>Ejercicio 3 ★ — $SO(2)$ y los ángulos
+
+[Ver la solución →](soluciones.md#ej3)
 
 a) Demuestra que todo $R\in SO(2)$ es de la forma $R(\theta) = \begin{bmatrix}\cos\theta & -\sin\theta\\ \sin\theta & \cos\theta\end{bmatrix}$.
 
@@ -74,7 +82,9 @@ promediar $179^\circ$ y $-179^\circ$ del [§1 de la teoría](teoria/01_motivacio
 
 ---
 
-### Ejercicio 4 ★★ — Fórmula de Rodrigues
+### <a id="ej4"></a>Ejercicio 4 ★★ — Fórmula de Rodrigues
+
+[Ver la solución →](soluciones.md#ej4)
 
 Sea $\boldsymbol\theta = \theta\mathbf u$ con $\|\mathbf u\| = 1$.
 
@@ -94,7 +104,9 @@ Deduce una fórmula para $\mathrm{Log}$ y explica qué falla cuando $\theta\to0$
 
 ---
 
-### Ejercicio 5 ★★ — Exp y Log en $SE(2)$
+### <a id="ej5"></a>Ejercicio 5 ★★ — Exp y Log en $SE(2)$
+
+[Ver la solución →](soluciones.md#ej5)
 
 Sea $\tau = (\rho, \theta)$, $\rho\in\mathbb{R}^2$, y
 $\tau^\wedge = \begin{bmatrix}\theta[1]_\times & \rho\\ 0&0\end{bmatrix}$.
@@ -114,7 +126,9 @@ como un movimiento del robot.
 
 ---
 
-### Ejercicio 6 ★★ — La adjunta
+### <a id="ej6"></a>Ejercicio 6 ★★ — La adjunta
+
+[Ver la solución →](soluciones.md#ej6)
 
 a) En $SE(2)$, calcula $X\tau^\wedge X^{-1}$ y deduce
 $\mathrm{Ad}_X = \begin{bmatrix} R & -[1]_\times t\\0&1\end{bmatrix}$.
@@ -129,7 +143,9 @@ d) Comprueba que $\mathrm{Ad}_{XY} = \mathrm{Ad}_X\mathrm{Ad}_Y$ en $SE(2)$.
 
 ---
 
-### Ejercicio 7 ★★ — Perturbación local frente a global
+### <a id="ej7"></a>Ejercicio 7 ★★ — Perturbación local frente a global
+
+[Ver la solución →](soluciones.md#ej7)
 
 a) Demuestra que $X\oplus\tau = \mathrm{Exp}(\mathrm{Ad}_X\tau)\,X$, es decir, que la perturbación
 local $\tau$ equivale a la perturbación global $\mathrm{Ad}_X\tau$.
@@ -143,7 +159,9 @@ misma incertidumbre expresada en el marco global?
 
 ---
 
-### Ejercicio 8 ★★ — Jacobianos de los bloques elementales en $SE(2)$
+### <a id="ej8"></a>Ejercicio 8 ★★ — Jacobianos de los bloques elementales en $SE(2)$
+
+[Ver la solución →](soluciones.md#ej8)
 
 Con la definición de jacobiano derecho
 $J = \lim_{\tau\to0}\frac{f(X\oplus\tau)\ominus f(X)}{\tau}$, deduce:
@@ -161,7 +179,9 @@ de un landmark del mundo en el marco del robot) respecto a $X$ y a $p$.
 
 ---
 
-### Ejercicio 9 ★★ — Propagación de covarianza por $X\oplus\tau$
+### <a id="ej9"></a>Ejercicio 9 ★★ — Propagación de covarianza por $X\oplus\tau$
+
+[Ver la solución →](soluciones.md#ej9)
 
 a) Sea $X$ fijo y $\tau = \bar\tau + \delta$ con $\delta\sim\mathcal N(0,\Sigma_\tau)$. Demuestra
 que, a primer orden, $Y = X\oplus\tau$ es una gaussiana concentrada alrededor de
@@ -177,7 +197,9 @@ $\bar\tau$ es pequeño?
 
 ---
 
-### Ejercicio 10 ★★ — Por qué falla la gaussiana en $(x, y, \theta)$
+### <a id="ej10"></a>Ejercicio 10 ★★ — Por qué falla la gaussiana en $(x, y, \theta)$
+
+[Ver la solución →](soluciones.md#ej10)
 
 a) Un robot en el origen gira un ángulo aleatorio $\theta\sim\mathcal N(0,\sigma^2)$ y avanza una
 distancia exacta $L$. Calcula la media y la covarianza de su posición $(x, y)$. ¿Es la media una
@@ -195,7 +217,9 @@ muestras de Monte Carlo (la implementarás en el notebook 02).
 
 ---
 
-### Ejercicio 11 ★★★ — Jacobiano derecho de $SO(3)$
+### <a id="ej11"></a>Ejercicio 11 ★★★ — Jacobiano derecho de $SO(3)$
+
+[Ver la solución →](soluciones.md#ej11)
 
 a) Demuestra que, en cualquier grupo de Lie,
 $$
@@ -215,7 +239,9 @@ $J_r^{-1}(\boldsymbol\theta) = I + \frac12\boldsymbol\theta^\wedge + \left(\frac
 
 ---
 
-### Ejercicio 12 ★★★ — Fórmula de Baker–Campbell–Hausdorff
+### <a id="ej12"></a>Ejercicio 12 ★★★ — Fórmula de Baker–Campbell–Hausdorff
+
+[Ver la solución →](soluciones.md#ej12)
 
 a) Con $A = a^\wedge$ y $B = b^\wedge$ pequeños, desarrolla $\log(\exp(A)\exp(B))$ hasta segundo
 orden y demuestra que
@@ -232,7 +258,9 @@ que muestre que el error de la aproximación de orden $k$ decrece como $\varepsi
 
 ---
 
-### Ejercicio 13 ★★★ — Puente: los corchetes del uniciclo
+### <a id="ej13"></a>Ejercicio 13 ★★★ — Puente: los corchetes del uniciclo
+
+[Ver la solución →](soluciones.md#ej13)
 
 El uniciclo es $\dot x = v\cos\theta$, $\dot y = v\sin\theta$, $\dot\theta = \omega$, es decir,
 $\dot q = g_1(q)v + g_2(q)\omega$ con $q = (x,y,\theta)$.
@@ -256,7 +284,9 @@ orden $t^2$ y relaciónala con el conmutador de flujos.
 
 ---
 
-### Ejercicio 14 ★★★ — $J_r$ como serie de la adjunta
+### <a id="ej14"></a>Ejercicio 14 ★★★ — $J_r$ como serie de la adjunta
+
+[Ver la solución →](soluciones.md#ej14)
 
 a) Demuestra que $\mathrm{Ad}_{\mathrm{Exp}(\tau)} = \exp(\mathrm{ad}_\tau)$.
 *Pista:* deriva $s\mapsto\mathrm{Ad}_{\mathrm{Exp}(s\tau)}$.
@@ -273,3 +303,7 @@ $$
 
 d) Demuestra que $J_l(\tau) = \mathrm{Ad}_{\mathrm{Exp}(\tau)}J_r(\tau)$ y úsalo para comprobar tu
 resultado en un ejemplo numérico.
+
+---
+
+[Índice de la fase](teoria.md) · [Soluciones →](soluciones.md)

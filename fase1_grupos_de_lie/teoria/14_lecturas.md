@@ -1,6 +1,6 @@
 # 14. Lecturas
 
-[← 13. Formulario](13_formulario.md) · [Índice](../teoria.md)
+[← 13. Formulario](13_formulario.md) · [Índice](../teoria.md) · [Fase 2 · 0. De los grupos de Lie a la cinemática →](../../fase2_cinematica_screw/teoria/00_de_grupos_a_cinematica.md)
 
 > **Fase 1 · Grupos de Lie «para ingenieros».** Perturbación por la derecha, $X\oplus\tau = X\,\mathrm{Exp}(\tau)$. Orden del vector tangente: $SE(2)$, $\tau = (\rho_x, \rho_y, \theta)$; $SE(3)$, $\tau = (\boldsymbol\rho, \boldsymbol\theta)$. [Convenciones completas](../teoria.md#convenciones).
 
@@ -21,4 +21,4 @@ Las referencias completas están en [bibliografia/BIBLIOGRAFIA.md](../../bibliog
 
 ---
 
-[← 13. Formulario](13_formulario.md) · [Índice](../teoria.md)
+[← 13. Formulario](13_formulario.md) · [Índice](../teoria.md) · [Fase 2 · 0. De los grupos de Lie a la cinemática →](../../fase2_cinematica_screw/teoria/00_de_grupos_a_cinematica.md)

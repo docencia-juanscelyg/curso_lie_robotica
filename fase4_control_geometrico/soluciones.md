@@ -1,5 +1,7 @@
 # Fase 4 — Soluciones
 
+[← Ejercicios](ejercicios.md) · [Índice de la fase](teoria.md)
+
 > **Convenciones:** las de la Fase 1 (Solà et al., 2018): $X\oplus\tau = X\,\mathrm{Exp}(\tau)$.
 > $SE(2)$: $\tau = (\rho_x,\rho_y,\theta)$, $\mathrm{ad}_{(\rho,\theta)} = \begin{bmatrix}\theta E & -E\rho\\0&0\end{bmatrix}$,
 > $E = [1]_\times$. Velocidades en el cuerpo. Eje $z$ del mundo hacia arriba. Errores en $SO(3)$:
@@ -22,7 +24,9 @@ $$
 
 ---
 
-## Ejercicio 1 — El vector de error $e_R$ como gradiente
+## <a id="ej1"></a>Ejercicio 1 — El vector de error $e_R$ como gradiente
+
+[← Ver el enunciado](ejercicios.md#ej1)
 
 **a)** Escribimos $M = S + a^\wedge$ con $S = \tfrac12(M + M^\top)$ simétrica y
 $a = \tfrac12(M - M^\top)^\vee$. La traza de una simétrica por una antisimétrica es nula
@@ -59,7 +63,9 @@ gradiente por diferencias finitas y forma ángulo-eje).
 
 ---
 
-## Ejercicio 2 — Derivadas de las funciones de error
+## <a id="ej2"></a>Ejercicio 2 — Derivadas de las funciones de error
+
+[← Ver el enunciado](ejercicios.md#ej2)
 
 **a)** $\dot{\tilde R} = \dot R_d^\top R + R_d^\top\dot R = -\Omega_d^\wedge R_d^\top R + R_d^\top R\,\Omega^\wedge$.
 Usando $\Omega_d^\wedge\tilde R = \tilde R\,(\tilde R^\top\Omega_d)^\wedge$ (la adjunta de $SO(3)$),
@@ -106,7 +112,9 @@ cabecera y valores singulares).
 
 ---
 
-## Ejercicio 3 — Cotas de $\Psi$ en función de $e_R$
+## <a id="ej3"></a>Ejercicio 3 — Cotas de $\Psi$ en función de $e_R$
+
+[← Ver el enunciado](ejercicios.md#ej3)
 
 **a)** $\|e_R\|^2 = \sin^2\alpha = (1-\cos\alpha)(1+\cos\alpha) = \Psi(2-\Psi)$.
 
@@ -121,7 +129,9 @@ $\Psi\le c\|e_R\|^2$ puede valer allí. Es el mismo punto crítico espurio del �
 
 ---
 
-## Ejercicio 4 — La obstrucción en $S^1$ y los puntos críticos de $\Psi_G$
+## <a id="ej4"></a>Ejercicio 4 — La obstrucción en $S^1$ y los puntos críticos de $\Psi_G$
+
+[← Ver el enunciado](ejercicios.md#ej4)
 
 **a)** Si $0$ es asintóticamente estable, existe $\varepsilon>0$ con $F(\alpha)<0$ en $(0,\varepsilon)$
 y $F(\alpha)>0$ en $(-\varepsilon, 0)$ (si no, habría puntos cercanos que no se acercan a $0$). Por
@@ -148,7 +158,9 @@ giro de $\pi$ es crítico; una búsqueda con muchos puntos iniciales no encuentr
 
 ---
 
-## Ejercicio 5 — Regulación de actitud: Lyapunov y LaSalle
+## <a id="ej5"></a>Ejercicio 5 — Regulación de actitud: Lyapunov y LaSalle
+
+[← Ver el enunciado](ejercicios.md#ej5)
 
 **a)** $\dot V = k_R\,e_R\cdot\Omega + \Omega^\top J\dot\Omega = k_R e_R\cdot\Omega + \Omega\cdot(M - \Omega\times J\Omega)$.
 Como $\Omega\cdot(\Omega\times J\Omega) = 0$, sustituyendo $M$: $\dot V = -k_\Omega\|\Omega\|^2$.
@@ -175,7 +187,9 @@ desde $179°$, permanencia exacta en $\mathrm{diag}(1,-1,-1)$ y salida desde $\m
 
 ---
 
-## Ejercicio 6 — Seguimiento de actitud: el lazo cerrado
+## <a id="ej6"></a>Ejercicio 6 — Seguimiento de actitud: el lazo cerrado
+
+[← Ver el enunciado](ejercicios.md#ej6)
 
 **a)** Derivando $e_\Omega = \Omega - R^\top R_d\Omega_d$ con
 $\tfrac{d}{dt}(R^\top R_d) = -\Omega^\wedge R^\top R_d + R^\top R_d\Omega_d^\wedge$ y
@@ -203,7 +217,9 @@ $\dot V_0$, y polos de la linealización comparados con los del jacobiano numér
 
 ---
 
-## Ejercicio 7 — Cuadrotor: error de traslación y error de masa
+## <a id="ej7"></a>Ejercicio 7 — Cuadrotor: error de traslación y error de masa
+
+[← Ver el enunciado](ejercicios.md#ej7)
 
 **a)** $m\dot e_v = fRe_3 - mge_3 - m\ddot x_d$ y $f = F_d\cdot Re_3$. Sumando y restando $F_d$:
 $m\dot e_v = F_d - mge_3 - m\ddot x_d + X = -k_xe_x - k_ve_v + X$.
@@ -234,7 +250,9 @@ aleatorias, vuelo estacionario y simulación con $\hat m = 0{,}9\,m$).
 
 ---
 
-## Ejercicio 8 — Cuadrotor: derivadas de $R_d$
+## <a id="ej8"></a>Ejercicio 8 — Cuadrotor: derivadas de $R_d$
+
+[← Ver el enunciado](ejercicios.md#ej8)
 
 **a)** $r^2 = u\cdot u$, luego $r\dot r = u\cdot\dot u$ y $\dot r = n\cdot\dot u$. De $u = rn$:
 $\dot u = \dot rn + r\dot n$, así que $\dot n = (\dot u - n\dot r)/r$. Derivando otra vez $\dot u = \dot rn + r\dot n$:
@@ -259,7 +277,9 @@ analítica).
 
 ---
 
-## Ejercicio 9 — Frobenius y el integrador de Brockett
+## <a id="ej9"></a>Ejercicio 9 — Frobenius y el integrador de Brockett
+
+[← Ver el enunciado](ejercicios.md#ej9)
 
 **a)** $[g_1, g_2] = \frac{\partial g_2}{\partial q}g_1 - \frac{\partial g_1}{\partial q}g_2 = (0,0,1) - (0,0,1) = 0$:
 la distribución es involutiva. Con $h = z - xy$, $dh = (-y, -x, 1)$, y
@@ -285,7 +305,9 @@ integral numérica de $\Delta z$ en un círculo).
 
 ---
 
-## Ejercicio 10 — Filtraciones y vectores de crecimiento
+## <a id="ej10"></a>Ejercicio 10 — Filtraciones y vectores de crecimiento
+
+[← Ver el enunciado](ejercicios.md#ej10)
 
 **a)** Con $g_1 = (\cos\theta, \sin\theta, \tan\phi/l, 0)$ y $g_2 = e_4$:
 
@@ -315,7 +337,9 @@ $\mathrm{ad}_{g_1}^kg_2$ y corchetes nulos en la forma encadenada para $n = 4, \
 
 ---
 
-## Ejercicio 11 — Transformación a forma encadenada
+## <a id="ej11"></a>Ejercicio 11 — Transformación a forma encadenada
+
+[← Ver el enunciado](ejercicios.md#ej11)
 
 **a)** Con $\dot x = v\cos\theta$, $\dot y = v\sin\theta$, $\dot\theta = \omega$:
 
@@ -344,7 +368,9 @@ $u_2$; interpretación con $X^{-1}$ de `lielib.se2`).
 
 ---
 
-## Ejercicio 12 — Base de Philip Hall y fórmula de Witt
+## <a id="ej12"></a>Ejercicio 12 — Base de Philip Hall y fórmula de Witt
+
+[← Ver el enunciado](ejercicios.md#ej12)
 
 **a)** Longitud 1: $g_1 < g_2$. Longitud 2: $[g_1, g_2]$ ($g_1<g_2$, $g_2$ generador). Longitud 3:
 $[A, [g_1,g_2]]$ con $A < [g_1, g_2]$ y $g_1\le A$: $A = g_1$ o $g_2$. Longitud 4: con $B$ de longitud 3,
@@ -369,7 +395,9 @@ simbólico con los campos del coche, y corchetes del uniciclo).
 
 ---
 
-## Ejercicio 13 — Brockett y la linealización en un equilibrio
+## <a id="ej13"></a>Ejercicio 13 — Brockett y la linealización en un equilibrio
+
+[← Ver el enunciado](ejercicios.md#ej13)
 
 **a)** $F(q, u) = (v\cos\theta, v\sin\theta, \omega)$. Para $|\theta|<\pi/2$, $F = (0, \varepsilon, 0)$
 exige $v\cos\theta = 0$, luego $v = 0$, luego $v\sin\theta = 0\neq\varepsilon$. La imagen de un entorno de
@@ -397,7 +425,9 @@ de controlabilidad en el equilibrio y a lo largo de una recta).
 
 ---
 
-## Ejercicio 14 — Dinámica del error del uniciclo y Lyapunov de Kanayama
+## <a id="ej14"></a>Ejercicio 14 — Dinámica del error del uniciclo y Lyapunov de Kanayama
+
+[← Ver el enunciado](ejercicios.md#ej14)
 
 **a)** $\frac{d}{dt}X^{-1} = -X^{-1}\dot XX^{-1} = -u^\wedge X^{-1}$. Entonces
 $\dot E = -u^\wedge X^{-1}X_d + X^{-1}X_du_d^\wedge = -u^\wedge E + Eu_d^\wedge$.
@@ -430,7 +460,9 @@ coordenadas, $\dot V$ con estados aleatorios y una simulación con $V(0)$ cerca 
 
 ---
 
-## Ejercicio 15 — Puente: el corchete dentro de la matriz de controlabilidad
+## <a id="ej15"></a>Ejercicio 15 — Puente: el corchete dentro de la matriz de controlabilidad
+
+[← Ver el enunciado](ejercicios.md#ej15)
 
 **a)** $E = I + \xi^\wedge + O(\|\xi\|^2)$ y $u^\wedge = u_d^\wedge + w^\wedge$ en $\dot E = -u^\wedge E + Eu_d^\wedge$:
 
@@ -472,3 +504,7 @@ grupo, y en los dos casos es la referencia en movimiento ($u$ o $u_d\ne 0$) la q
 
 **Verificación:** `test_ej15_puente_controlabilidad` (A frente al jacobiano de la dinámica exacta, rangos
 para varios $u_d$, columna $AB$ frente a `se2.ad`, polinomio característico del lazo cerrado lineal).
+
+---
+
+[← Ejercicios](ejercicios.md) · [Índice de la fase](teoria.md)

@@ -1,5 +1,7 @@
 # Fase 1 — Soluciones
 
+[← Ejercicios](ejercicios.md) · [Índice de la fase](teoria.md)
+
 > **Convenciones:** notación de Solà et al. (2018); perturbación por la derecha,
 > $X\oplus\tau = X\,\mathrm{Exp}(\tau)$, $Y\ominus X = \mathrm{Log}(X^{-1}Y)$. Orden del vector
 > tangente: $SE(2)$: $\tau = (\rho_x, \rho_y, \theta)$; $SE(3)$: $\tau = (\boldsymbol\rho,\boldsymbol\theta)$.
@@ -14,7 +16,9 @@ Cada solución termina con un apartado **Verificación** que indica qué test de
 
 ---
 
-## Ejercicio 1 — Axiomas de grupo y estructura de variedad
+## <a id="ej1"></a>Ejercicio 1 — Axiomas de grupo y estructura de variedad
+
+[← Ver el enunciado](ejercicios.md#ej1)
 
 **a) $SO(3)$ es un grupo.**
 
@@ -68,7 +72,9 @@ contraejemplo) y `test_ej1_diferencial_suprayectiva` (rango 6 de $DF(R)$ con Sym
 
 ---
 
-## Ejercicio 2 — $\mathfrak{so}(3)$ y el producto vectorial
+## <a id="ej2"></a>Ejercicio 2 — $\mathfrak{so}(3)$ y el producto vectorial
+
+[← Ver el enunciado](ejercicios.md#ej2)
 
 **a)** Derivando $R(t)^\top R(t) = I$: $\dot R^\top R + R^\top\dot R = 0$. En $t=0$, $R = I$ y queda
 $\dot R(0)^\top + \dot R(0) = 0$.
@@ -105,7 +111,9 @@ $(\mathfrak{so}(3), [\cdot,\cdot])$ es isomorfa a $(\mathbb{R}^3, \times)$.
 
 ---
 
-## Ejercicio 3 — $SO(2)$ y los ángulos
+## <a id="ej3"></a>Ejercicio 3 — $SO(2)$ y los ángulos
+
+[← Ver el enunciado](ejercicios.md#ej3)
 
 **a)** Las columnas de $R$ son ortonormales. La primera es unitaria, así que es
 $(\cos\theta,\sin\theta)$ para algún $\theta$. La segunda es unitaria y ortogonal a la primera:
@@ -134,7 +142,9 @@ porque trata el ángulo como un número real; en el tangente la resta respeta la
 
 ---
 
-## Ejercicio 4 — Fórmula de Rodrigues
+## <a id="ej4"></a>Ejercicio 4 — Fórmula de Rodrigues
+
+[← Ver el enunciado](ejercicios.md#ej4)
 
 **a)** Para todo $v$: $\mathbf u^\wedge\mathbf u^\wedge v = \mathbf u\times(\mathbf u\times v) = \mathbf u(\mathbf u^\top v) - v(\mathbf u^\top\mathbf u) = (\mathbf u\mathbf u^\top - I)v$.
 Entonces $(\mathbf u^\wedge)^3 = \mathbf u^\wedge(\mathbf u\mathbf u^\top - I) = -\mathbf u^\wedge$,
@@ -182,7 +192,9 @@ $\|\mathbf u\|=1$ y coincidencia de las series de coeficientes) y `test_ej4_log_
 
 ---
 
-## Ejercicio 5 — Exp y Log en $SE(2)$
+## <a id="ej5"></a>Ejercicio 5 — Exp y Log en $SE(2)$
+
+[← Ver el enunciado](ejercicios.md#ej5)
 
 **a)** Por inducción, para $k\ge1$,
 
@@ -242,7 +254,9 @@ tangente $(\pi/2, 0, \pi/2)$ describen la misma pose, pero son cosas distintas.
 
 ---
 
-## Ejercicio 6 — La adjunta
+## <a id="ej6"></a>Ejercicio 6 — La adjunta
+
+[← Ver el enunciado](ejercicios.md#ej6)
 
 **a)** Con $X = \begin{bmatrix}R&t\\0&1\end{bmatrix}$ y $\tau^\wedge = \begin{bmatrix}\theta E&\rho\\0&0\end{bmatrix}$:
 
@@ -294,7 +308,9 @@ usando $R_XE = ER_X$.
 
 ---
 
-## Ejercicio 7 — Perturbación local frente a global
+## <a id="ej7"></a>Ejercicio 7 — Perturbación local frente a global
+
+[← Ver el enunciado](ejercicios.md#ej7)
 
 **a)** Insertando $X^{-1}X$ y usando $X\exp(A)X^{-1} = \exp(XAX^{-1})$ (que sale de la serie,
 porque $(XAX^{-1})^k = XA^kX^{-1}$):
@@ -324,7 +340,9 @@ $$
 
 ---
 
-## Ejercicio 8 — Jacobianos de los bloques elementales en $SE(2)$
+## <a id="ej8"></a>Ejercicio 8 — Jacobianos de los bloques elementales en $SE(2)$
+
+[← Ver el enunciado](ejercicios.md#ej8)
 
 La técnica es siempre la misma: perturbar por la derecha, reescribir el resultado como
 $f(X)\,\mathrm{Exp}(\text{algo})$ y leer el coeficiente de la perturbación.
@@ -374,7 +392,9 @@ finitas), además de `test_jac_inverse`, `test_jac_compose` y `test_jac_act` en 
 
 ---
 
-## Ejercicio 9 — Propagación de covarianza por $X\oplus\tau$
+## <a id="ej9"></a>Ejercicio 9 — Propagación de covarianza por $X\oplus\tau$
+
+[← Ver el enunciado](ejercicios.md#ej9)
 
 **a)** Por la definición de $J_r$ (teoría, [§8.2](teoria/08_jacobianos.md#82-los-jacobianos-derecho-e-izquierdo-de-exp)):
 
@@ -413,7 +433,9 @@ fórmula de primer orden).
 
 ---
 
-## Ejercicio 10 — Por qué falla la gaussiana en $(x, y, \theta)$
+## <a id="ej10"></a>Ejercicio 10 — Por qué falla la gaussiana en $(x, y, \theta)$
+
+[← Ver el enunciado](ejercicios.md#ej10)
 
 **a)** La posición es $(L\cos\theta, L\sin\theta)$. Con $\theta\sim\mathcal N(0,\sigma^2)$,
 $\mathbb E[\cos\theta] = e^{-\sigma^2/2}$, $\mathbb E[\sin\theta] = 0$,
@@ -462,7 +484,9 @@ $3\sigma$ de cada modelo sobre la nube. El notebook 02 lo hace.
 
 ---
 
-## Ejercicio 11 — Jacobiano derecho de $SO(3)$
+## <a id="ej11"></a>Ejercicio 11 — Jacobiano derecho de $SO(3)$
+
+[← Ver el enunciado](ejercicios.md#ej11)
 
 **a)** Sea $Y(s) = \mathrm{Exp}(-s\tau)\,\mathrm{Exp}(s(\tau+\varepsilon\delta))$, con $Y(0) = I$.
 Derivando (las dos exponenciales son de la forma $\exp(sA)$, con derivada $A\exp(sA)$):
@@ -530,7 +554,9 @@ En $\theta\to0$, $\gamma\to\frac1{12}$ (serie en `lielib.utils.jr_inv_coeff`).
 
 ---
 
-## Ejercicio 12 — Fórmula de Baker–Campbell–Hausdorff
+## <a id="ej12"></a>Ejercicio 12 — Fórmula de Baker–Campbell–Hausdorff
+
+[← Ver el enunciado](ejercicios.md#ej12)
 
 **a)** Con $\exp(A) = I + A + \frac12A^2 + O(3)$:
 
@@ -574,7 +600,9 @@ $SE(2)$) y `test_ej12_conmutador_de_grupo`.
 
 ---
 
-## Ejercicio 13 — Puente: los corchetes del uniciclo
+## <a id="ej13"></a>Ejercicio 13 — Puente: los corchetes del uniciclo
+
+[← Ver el enunciado](ejercicios.md#ej13)
 
 **a)** $g_1 = (\cos\theta, \sin\theta, 0)$, $g_2 = (0,0,1)$. Sus jacobianos:
 $\frac{\partial g_1}{\partial q} = \begin{bmatrix}0&0&-\sin\theta\\0&0&\cos\theta\\0&0&0\end{bmatrix}$,
@@ -650,7 +678,9 @@ del ejercicio 12c.
 
 ---
 
-## Ejercicio 14 — $J_r$ como serie de la adjunta
+## <a id="ej14"></a>Ejercicio 14 — $J_r$ como serie de la adjunta
+
+[← Ver el enunciado](ejercicios.md#ej14)
 
 **a)** Sea $M(s) = \mathrm{Ad}_{\mathrm{Exp}(s\tau)}$. Como $\mathrm{Ad}$ es un homomorfismo,
 $M(s+h) = M(s)M(h)$, y
@@ -699,3 +729,7 @@ orden de $10^{-16}$.
 **Verificación:** `test_ej14_serie_simbolica_se2` (SymPy: la integral
 $\int_0^1\mathrm{Ad}_{\mathrm{Exp}(-s\tau)}ds$ coincide con la forma cerrada) y
 `test_Jr_Jl_identidades` en `test_grupos.py`.
+
+---
+
+[← Ejercicios](ejercicios.md) · [Índice de la fase](teoria.md)

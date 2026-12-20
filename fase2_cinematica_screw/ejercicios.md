@@ -1,5 +1,7 @@
 # Fase 2 — Ejercicios
 
+[Índice de la fase](teoria.md) · [Soluciones →](soluciones.md)
+
 > **Convenciones:** las de la Fase 1 (Solà et al., 2018; perturbación por la derecha). Twists y
 > ejes de tornillo en el orden $\mathcal V = (v, \omega)$, $\mathcal S = (v,\omega)$ (traslación
 > primero, como $\tau = (\rho,\theta)$ de $SE(3)$); wrenches $\mathcal F = (f, m)$. Lynch & Park
@@ -13,25 +15,27 @@ Las soluciones están en [soluciones.md](soluciones.md). Las comprobaciones con 
 cada solución están en [`tests/test_soluciones_fase2.py`](../tests/test_soluciones_fase2.py).
 Varios ejercicios usan resultados de la Fase 1; se indica cuáles en cada enunciado.
 
-| # | Tema | Teoría | Dificultad |
-|---|------|--------|------------|
-| 1 | Twists de un movimiento de carrusel | [§1](teoria/01_twists.md) | ★ |
-| 2 | Ejes de tornillo y su lectura inversa | [§2](teoria/02_tornillos.md) | ★ |
-| 3 | PoE de un brazo plano 2R | [§4](teoria/04_poe.md) | ★ |
-| 4 | La exponencial de un tornillo | [§2](teoria/02_tornillos.md) | ★★ |
-| 5 | Teorema de Chasles en el plano y en el espacio | [§2](teoria/02_tornillos.md) | ★★ |
-| 6 | Wrenches: cambio de marco, eje central y reciprocidad | [§3](teoria/03_wrenches.md) | ★★ |
-| 7 | Robot SCARA: PoE y jacobiano espacial | [§4](teoria/04_poe.md), [§6](teoria/06_jacobianos.md) | ★★ |
-| 8 | De Denavit–Hartenberg a PoE | [§5](teoria/05_dh.md) | ★★ |
-| 9 | Jacobianos del 2R: espacial, del cuerpo y singularidades | [§6](teoria/06_jacobianos.md) | ★★ |
-| 10 | Estática y elipses en el 2R | [§7](teoria/07_estatica_singularidades.md) | ★★ |
-| 11 | La derivada del jacobiano y la aceleración | [§6.5](teoria/06_jacobianos.md#65-la-segunda-derivada-es-un-corchete-de-lie) | ★★★ |
-| 12 | Newton en el grupo y convergencia cuadrática | [§8](teoria/08_ik_newton.md) | ★★★ |
-| 13 | Puente: Maurer–Cartan como condición de integrabilidad | [§6](teoria/06_jacobianos.md), [Fase 1 §12](../fase1_grupos_de_lie/teoria/12_puente_campos.md) | ★★★ |
+| # | Tema | Teoría | Dificultad | Solución |
+|---|------|--------|------------|----------|
+| [1](#ej1) | Twists de un movimiento de carrusel | [§1](teoria/01_twists.md) | ★ | [ver](soluciones.md#ej1) |
+| [2](#ej2) | Ejes de tornillo y su lectura inversa | [§2](teoria/02_tornillos.md) | ★ | [ver](soluciones.md#ej2) |
+| [3](#ej3) | PoE de un brazo plano 2R | [§4](teoria/04_poe.md) | ★ | [ver](soluciones.md#ej3) |
+| [4](#ej4) | La exponencial de un tornillo | [§2](teoria/02_tornillos.md) | ★★ | [ver](soluciones.md#ej4) |
+| [5](#ej5) | Teorema de Chasles en el plano y en el espacio | [§2](teoria/02_tornillos.md) | ★★ | [ver](soluciones.md#ej5) |
+| [6](#ej6) | Wrenches: cambio de marco, eje central y reciprocidad | [§3](teoria/03_wrenches.md) | ★★ | [ver](soluciones.md#ej6) |
+| [7](#ej7) | Robot SCARA: PoE y jacobiano espacial | [§4](teoria/04_poe.md), [§6](teoria/06_jacobianos.md) | ★★ | [ver](soluciones.md#ej7) |
+| [8](#ej8) | De Denavit–Hartenberg a PoE | [§5](teoria/05_dh.md) | ★★ | [ver](soluciones.md#ej8) |
+| [9](#ej9) | Jacobianos del 2R: espacial, del cuerpo y singularidades | [§6](teoria/06_jacobianos.md) | ★★ | [ver](soluciones.md#ej9) |
+| [10](#ej10) | Estática y elipses en el 2R | [§7](teoria/07_estatica_singularidades.md) | ★★ | [ver](soluciones.md#ej10) |
+| [11](#ej11) | La derivada del jacobiano y la aceleración | [§6.5](teoria/06_jacobianos.md#65-la-segunda-derivada-es-un-corchete-de-lie) | ★★★ | [ver](soluciones.md#ej11) |
+| [12](#ej12) | Newton en el grupo y convergencia cuadrática | [§8](teoria/08_ik_newton.md) | ★★★ | [ver](soluciones.md#ej12) |
+| [13](#ej13) | Puente: Maurer–Cartan como condición de integrabilidad | [§6](teoria/06_jacobianos.md), [Fase 1 §12](../fase1_grupos_de_lie/teoria/12_puente_campos.md) | ★★★ | [ver](soluciones.md#ej13) |
 
 ---
 
-### Ejercicio 1 ★ — Twists de un movimiento de carrusel
+### <a id="ej1"></a>Ejercicio 1 ★ — Twists de un movimiento de carrusel
+
+[Ver la solución →](soluciones.md#ej1)
 
 Un sólido se mueve según
 
@@ -54,7 +58,9 @@ movimiento helicoidal.
 
 ---
 
-### Ejercicio 2 ★ — Ejes de tornillo y su lectura inversa
+### <a id="ej2"></a>Ejercicio 2 ★ — Ejes de tornillo y su lectura inversa
+
+[Ver la solución →](soluciones.md#ej2)
 
 a) Demuestra que $\mathcal S = (-\hat s\times q + h\hat s, \hat s)$ no cambia si se sustituye $q$
 por otro punto del mismo eje, $q + \lambda\hat s$.
@@ -70,7 +76,9 @@ el más cercano al origen.
 
 ---
 
-### Ejercicio 3 ★ — PoE de un brazo plano 2R
+### <a id="ej3"></a>Ejercicio 3 ★ — PoE de un brazo plano 2R
+
+[Ver la solución →](soluciones.md#ej3)
 
 Un brazo plano tiene dos articulaciones de rotación de eje $z$, en $(0,0,0)$ y $(L_1, 0, 0)$ en la
 configuración de referencia, y la herramienta en $(L_1+L_2, 0, 0)$, con sus ejes paralelos a los
@@ -86,7 +94,9 @@ e interprétalos geométricamente.
 
 ---
 
-### Ejercicio 4 ★★ — La exponencial de un tornillo
+### <a id="ej4"></a>Ejercicio 4 ★★ — La exponencial de un tornillo
+
+[Ver la solución →](soluciones.md#ej4)
 
 Sea $\mathcal S = (-\hat s\times q + h\hat s, \hat s)$ con $\|\hat s\| = 1$, y
 $R = \mathrm{Exp}(\hat s\theta)$.
@@ -106,7 +116,9 @@ d) ¿Qué trayectoria describe el punto $q$? ¿Y un punto a distancia $r$ del ej
 
 ---
 
-### Ejercicio 5 ★★ — Teorema de Chasles en el plano y en el espacio
+### <a id="ej5"></a>Ejercicio 5 ★★ — Teorema de Chasles en el plano y en el espacio
+
+[Ver la solución →](soluciones.md#ej5)
 
 a) **Plano.** Sea $X = (R(\varphi), t)\in SE(2)$ con $\varphi\notin 2\pi\mathbb{Z}$. Demuestra que
 existe un único punto fijo $c$ ($Rc + t = c$), que $X$ es la rotación de ángulo $\varphi$ alrededor
@@ -122,7 +134,9 @@ movimiento helicoidal.
 
 ---
 
-### Ejercicio 6 ★★ — Wrenches: cambio de marco, eje central y reciprocidad
+### <a id="ej6"></a>Ejercicio 6 ★★ — Wrenches: cambio de marco, eje central y reciprocidad
+
+[Ver la solución →](soluciones.md#ej6)
 
 a) Deduce $\mathcal F_b = \mathrm{Ad}_{T_{ab}}^\top\mathcal F_a$ de la invariancia de la potencia y
 escribe $f_b$ y $m_b$ explícitamente.
@@ -139,7 +153,9 @@ wrenches recíprocos a $\mathcal S$?
 
 ---
 
-### Ejercicio 7 ★★ — Robot SCARA: PoE y jacobiano espacial
+### <a id="ej7"></a>Ejercicio 7 ★★ — Robot SCARA: PoE y jacobiano espacial
+
+[Ver la solución →](soluciones.md#ej7)
 
 Un SCARA tiene cuatro articulaciones: rotación de eje $z$ por el origen; rotación de eje $z$ por
 $(L_1, 0, 0)$; prismática a lo largo de $z$; rotación de eje $z$ por $(L_1+L_2, 0, 0)$. En la
@@ -156,7 +172,9 @@ d) Comprueba que $\mathcal V_s = J_s\dot\theta$ derivando $T(\theta(t))$.
 
 ---
 
-### Ejercicio 8 ★★ — De Denavit–Hartenberg a PoE
+### <a id="ej8"></a>Ejercicio 8 ★★ — De Denavit–Hartenberg a PoE
+
+[Ver la solución →](soluciones.md#ej8)
 
 a) Demuestra que la cadena DH
 $T = \mathrm{Rot}_z(\theta_1)C_1\cdots\mathrm{Rot}_z(\theta_n)C_n$ es el PoE con
@@ -170,7 +188,9 @@ c) Comprueba simbólicamente que el PoE y la cadena DH dan la misma $T(\theta)$.
 
 ---
 
-### Ejercicio 9 ★★ — Jacobianos del 2R: espacial, del cuerpo y singularidades
+### <a id="ej9"></a>Ejercicio 9 ★★ — Jacobianos del 2R: espacial, del cuerpo y singularidades
+
+[Ver la solución →](soluciones.md#ej9)
 
 Con el brazo del ejercicio 3:
 
@@ -189,7 +209,9 @@ e) Comprueba que $J_b$ es el jacobiano derecho de $\theta\mapsto T(\theta)$ en e
 
 ---
 
-### Ejercicio 10 ★★ — Estática y elipses en el 2R
+### <a id="ej10"></a>Ejercicio 10 ★★ — Estática y elipses en el 2R
+
+[Ver la solución →](soluciones.md#ej10)
 
 Con el brazo del ejercicio 3, la herramienta ejerce sobre el entorno una fuerza $f$ en el plano,
 sin momento en la punta.
@@ -205,7 +227,9 @@ de fuerza. ¿Qué número aparece?
 
 ---
 
-### Ejercicio 11 ★★★ — La derivada del jacobiano y la aceleración
+### <a id="ej11"></a>Ejercicio 11 ★★★ — La derivada del jacobiano y la aceleración
+
+[Ver la solución →](soluciones.md#ej11)
 
 a) Demuestra que $\frac{\partial J_{s,j}}{\partial\theta_i} = [J_{s,i}, J_{s,j}] = \mathrm{ad}_{J_{s,i}}J_{s,j}$
 si $i<j$, y $0$ si $i\ge j$.
@@ -218,7 +242,9 @@ la aceleración de la herramienta. Compárala con la segunda derivada de la trig
 
 ---
 
-### Ejercicio 12 ★★★ — Newton en el grupo y convergencia cuadrática
+### <a id="ej12"></a>Ejercicio 12 ★★★ — Newton en el grupo y convergencia cuadrática
+
+[Ver la solución →](soluciones.md#ej12)
 
 Sea $r(\theta) = T_d\ominus T(\theta) = \mathrm{Log}(T(\theta)^{-1}T_d)$.
 
@@ -239,7 +265,9 @@ cocientes $e_{k+1}/e_k^2$.
 
 ---
 
-### Ejercicio 13 ★★★ — Puente: Maurer–Cartan como condición de integrabilidad
+### <a id="ej13"></a>Ejercicio 13 ★★★ — Puente: Maurer–Cartan como condición de integrabilidad
+
+[Ver la solución →](soluciones.md#ej13)
 
 Este ejercicio conecta la cinemática con la involutividad y el teorema de Frobenius.
 
@@ -261,3 +289,7 @@ $\partial_iT\,T^{-1} = A_i(\theta)^\wedge$, entonces $A$ cumple la ecuación de 
 d) Contrasta con el uniciclo de la Fase 1 ([ejercicio 13](../fase1_grupos_de_lie/ejercicios.md)): allí los campos de entrada no cumplen
 una condición de este tipo, porque su corchete se sale de la distribución. ¿Qué tiene que ver eso
 con la diferencia entre un manipulador (holónomo) y un robot móvil no holónomo?
+
+---
+
+[Índice de la fase](teoria.md) · [Soluciones →](soluciones.md)

@@ -1,5 +1,7 @@
 # Fase 3 — Localización
 
+[← Fase 2 — Cinemática y screw theory](../fase2_cinematica_screw/teoria.md) · [Mapa del curso](../README.md#mapa-del-curso) · [Fase 4 — Control geométrico →](../fase4_control_geometrico/teoria.md)
+
 Esta fase construye estimadores que viven en el grupo: filtros (ESKF, Invariant EKF), optimización
 en variedades (Gauss–Newton, pose graphs), preintegración de la IMU en $SE_2(3)$ y observadores no
 lineales en $SO(3)$. El hilo conductor es una pregunta: **¿dónde vive el error?** La respuesta
@@ -62,3 +64,7 @@ pixi run python fase3_localizacion/figuras/generar_figuras.py
 
 El script es determinista (semillas fijas). Las figuras de resultados (Monte Carlo) usan
 versiones reducidas de los experimentos de los notebooks.
+
+---
+
+[← Fase 2 — Cinemática y screw theory](../fase2_cinematica_screw/teoria.md) · [Mapa del curso](../README.md#mapa-del-curso) · [Fase 4 — Control geométrico →](../fase4_control_geometrico/teoria.md)

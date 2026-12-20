@@ -1,5 +1,7 @@
 # Fase 2 — Cinemática y screw theory
 
+[← Fase 1 — Grupos de Lie «para ingenieros»](../fase1_grupos_de_lie/teoria.md) · [Mapa del curso](../README.md#mapa-del-curso) · [Fase 3 — Localización →](../fase3_localizacion/teoria.md)
+
 Esta fase reinterpreta la cinemática de manipuladores serie con la maquinaria de la
 [Fase 1](../fase1_grupos_de_lie/teoria.md): los twists son vectores tangentes de $SE(3)$, el
 producto de exponenciales es una composición de $\mathrm{Exp}$, y los jacobianos espacial y del
@@ -55,3 +57,7 @@ pixi run python fase2_cinematica_screw/figuras/generar_figuras.py
 ```
 
 El script es determinista (semillas fijas).
+
+---
+
+[← Fase 1 — Grupos de Lie «para ingenieros»](../fase1_grupos_de_lie/teoria.md) · [Mapa del curso](../README.md#mapa-del-curso) · [Fase 3 — Localización →](../fase3_localizacion/teoria.md)

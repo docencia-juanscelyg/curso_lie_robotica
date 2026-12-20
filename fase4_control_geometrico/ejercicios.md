@@ -1,5 +1,7 @@
 # Fase 4 — Ejercicios
 
+[Índice de la fase](teoria.md) · [Soluciones →](soluciones.md)
+
 > **Convenciones:** las de la Fase 1 (Solà et al., 2018): $X\oplus\tau = X\,\mathrm{Exp}(\tau)$.
 > Tangente de $SE(2)$: $\tau = (\rho_x, \rho_y, \theta)$. Velocidades en el cuerpo:
 > $\dot R = R\Omega^\wedge$, $\dot X = Xu^\wedge$. Eje $z$ del mundo hacia arriba (empuje $+fRe_3$,
@@ -14,27 +16,29 @@ Las soluciones están en [soluciones.md](soluciones.md). Las comprobaciones con 
 cada solución están en [`tests/test_soluciones_fase4.py`](../tests/test_soluciones_fase4.py).
 Varios ejercicios usan resultados de fases anteriores; se indica cuáles en cada enunciado.
 
-| # | Tema | Teoría | Dificultad |
-|---|------|--------|------------|
-| 1 | El vector de error $e_R$ como gradiente | [§1.2](teoria/01_funciones_error.md#12-el-vector-de-error-e_r) | ★ |
-| 2 | Derivadas de las funciones de error | [§1.3](teoria/01_funciones_error.md#13-error-de-velocidad-y-derivadas) | ★★ |
-| 3 | Cotas de $\Psi$ en función de $e_R$ | [§1.2](teoria/01_funciones_error.md#12-el-vector-de-error-e_r) | ★ |
-| 4 | La obstrucción en $S^1$ y los puntos críticos de $\Psi_G$ | [§1.4](teoria/01_funciones_error.md#14-la-obstrucción-topológica) | ★★ |
-| 5 | Regulación de actitud: Lyapunov y LaSalle | [§2.2](teoria/02_control_actitud.md#22-regulación-un-pd-en-el-grupo) | ★★ |
-| 6 | Seguimiento de actitud: el lazo cerrado | [§2.3](teoria/02_control_actitud.md#23-seguimiento) | ★★ |
-| 7 | Cuadrotor: error de traslación y error de masa | [§3.2](teoria/03_cuadrotor.md#32-del-error-de-posición-a-la-actitud-deseada), [§3.4](teoria/03_cuadrotor.md#34-lazo-cerrado-y-estabilidad) | ★★ |
-| 8 | Cuadrotor: derivadas de $R_d$ | [§3.3](teoria/03_cuadrotor.md#33-velocidad-angular-deseada) | ★★ |
-| 9 | Frobenius y el integrador de Brockett | [§4](teoria/04_distribuciones.md) | ★★ |
-| 10 | Filtraciones y vectores de crecimiento | [§5.1](teoria/05_controlabilidad_noholonomos.md#51-la-filtración-de-una-distribución), [§5.3](teoria/05_controlabilidad_noholonomos.md#53-cuatro-ejemplos) | ★★ |
-| 11 | Transformación a forma encadenada | [§5.4](teoria/05_controlabilidad_noholonomos.md#54-transformación-a-forma-encadenada) | ★★ |
-| 12 | Base de Philip Hall y fórmula de Witt | [§5.2](teoria/05_controlabilidad_noholonomos.md#52-base-de-philip-hall) | ★ |
-| 13 | Brockett y la linealización en un equilibrio | [§6.2–6.3](teoria/06_uniciclo_se2.md#62-linealizar-en-un-equilibrio-no-funciona) | ★★ |
-| 14 | Dinámica del error del uniciclo y Lyapunov de Kanayama | [§7.2–7.3](teoria/07_seguimiento_uniciclo.md#72-el-error-en-el-grupo) | ★★ |
-| 15 | Puente: el corchete dentro de la matriz de controlabilidad | [§7.4–7.5](teoria/07_seguimiento_uniciclo.md#74-lectura-en-el-álgebra-la-linealización-a-lo-largo-de-la-referencia) | ★★★ |
+| # | Tema | Teoría | Dificultad | Solución |
+|---|------|--------|------------|----------|
+| [1](#ej1) | El vector de error $e_R$ como gradiente | [§1.2](teoria/01_funciones_error.md#12-el-vector-de-error-e_r) | ★ | [ver](soluciones.md#ej1) |
+| [2](#ej2) | Derivadas de las funciones de error | [§1.3](teoria/01_funciones_error.md#13-error-de-velocidad-y-derivadas) | ★★ | [ver](soluciones.md#ej2) |
+| [3](#ej3) | Cotas de $\Psi$ en función de $e_R$ | [§1.2](teoria/01_funciones_error.md#12-el-vector-de-error-e_r) | ★ | [ver](soluciones.md#ej3) |
+| [4](#ej4) | La obstrucción en $S^1$ y los puntos críticos de $\Psi_G$ | [§1.4](teoria/01_funciones_error.md#14-la-obstrucción-topológica) | ★★ | [ver](soluciones.md#ej4) |
+| [5](#ej5) | Regulación de actitud: Lyapunov y LaSalle | [§2.2](teoria/02_control_actitud.md#22-regulación-un-pd-en-el-grupo) | ★★ | [ver](soluciones.md#ej5) |
+| [6](#ej6) | Seguimiento de actitud: el lazo cerrado | [§2.3](teoria/02_control_actitud.md#23-seguimiento) | ★★ | [ver](soluciones.md#ej6) |
+| [7](#ej7) | Cuadrotor: error de traslación y error de masa | [§3.2](teoria/03_cuadrotor.md#32-del-error-de-posición-a-la-actitud-deseada), [§3.4](teoria/03_cuadrotor.md#34-lazo-cerrado-y-estabilidad) | ★★ | [ver](soluciones.md#ej7) |
+| [8](#ej8) | Cuadrotor: derivadas de $R_d$ | [§3.3](teoria/03_cuadrotor.md#33-velocidad-angular-deseada) | ★★ | [ver](soluciones.md#ej8) |
+| [9](#ej9) | Frobenius y el integrador de Brockett | [§4](teoria/04_distribuciones.md) | ★★ | [ver](soluciones.md#ej9) |
+| [10](#ej10) | Filtraciones y vectores de crecimiento | [§5.1](teoria/05_controlabilidad_noholonomos.md#51-la-filtración-de-una-distribución), [§5.3](teoria/05_controlabilidad_noholonomos.md#53-cuatro-ejemplos) | ★★ | [ver](soluciones.md#ej10) |
+| [11](#ej11) | Transformación a forma encadenada | [§5.4](teoria/05_controlabilidad_noholonomos.md#54-transformación-a-forma-encadenada) | ★★ | [ver](soluciones.md#ej11) |
+| [12](#ej12) | Base de Philip Hall y fórmula de Witt | [§5.2](teoria/05_controlabilidad_noholonomos.md#52-base-de-philip-hall) | ★ | [ver](soluciones.md#ej12) |
+| [13](#ej13) | Brockett y la linealización en un equilibrio | [§6.2–6.3](teoria/06_uniciclo_se2.md#62-linealizar-en-un-equilibrio-no-funciona) | ★★ | [ver](soluciones.md#ej13) |
+| [14](#ej14) | Dinámica del error del uniciclo y Lyapunov de Kanayama | [§7.2–7.3](teoria/07_seguimiento_uniciclo.md#72-el-error-en-el-grupo) | ★★ | [ver](soluciones.md#ej14) |
+| [15](#ej15) | Puente: el corchete dentro de la matriz de controlabilidad | [§7.4–7.5](teoria/07_seguimiento_uniciclo.md#74-lectura-en-el-álgebra-la-linealización-a-lo-largo-de-la-referencia) | ★★★ | [ver](soluciones.md#ej15) |
 
 ---
 
-### Ejercicio 1 ★ — El vector de error $e_R$ como gradiente
+### <a id="ej1"></a>Ejercicio 1 ★ — El vector de error $e_R$ como gradiente
+
+[Ver la solución →](soluciones.md#ej1)
 
 a) Demuestra que, para cualquier matriz $M\in\mathbb R^{3\times3}$ y $\sigma\in\mathbb R^3$,
    $-\tfrac12\,\mathrm{tr}(M\sigma^\wedge) = \tfrac12\big((M - M^\top)^\vee\big)\cdot\sigma$.
@@ -50,7 +54,9 @@ d) ¿Qué relación hay entre $e_R$ y $R\ominus R_d = \mathrm{Log}(R_d^\top R)$?
 
 ---
 
-### Ejercicio 2 ★★ — Derivadas de las funciones de error
+### <a id="ej2"></a>Ejercicio 2 ★★ — Derivadas de las funciones de error
+
+[Ver la solución →](soluciones.md#ej2)
 
 Sean $\dot R = R\Omega^\wedge$ y $\dot R_d = R_d\Omega_d^\wedge$, y $\tilde R = R_d^\top R$.
 
@@ -68,7 +74,9 @@ d) Con $\tilde R = \mathrm{Exp}(\alpha n)$, calcula los valores singulares de $C
 
 ---
 
-### Ejercicio 3 ★ — Cotas de $\Psi$ en función de $e_R$
+### <a id="ej3"></a>Ejercicio 3 ★ — Cotas de $\Psi$ en función de $e_R$
+
+[Ver la solución →](soluciones.md#ej3)
 
 a) Demuestra la identidad exacta $\|e_R\|^2 = \Psi(2 - \Psi)$.
 
@@ -79,7 +87,9 @@ c) ¿Por qué no existe una cota superior de $\Psi$ en función de $\|e_R\|^2$ v
 
 ---
 
-### Ejercicio 4 ★★ — La obstrucción en $S^1$ y los puntos críticos de $\Psi_G$
+### <a id="ej4"></a>Ejercicio 4 ★★ — La obstrucción en $S^1$ y los puntos críticos de $\Psi_G$
+
+[Ver la solución →](soluciones.md#ej4)
 
 a) Sea $\dot\alpha = F(\alpha)$ un campo continuo en la circunferencia $S^1$ ($F$ continua y
    $2\pi$-periódica) con un equilibrio asintóticamente estable en $\alpha = 0$. Demuestra que $F$ se
@@ -95,7 +105,9 @@ c) Con $G = I$, ¿cuál es el conjunto de puntos críticos? ¿Por qué decimos q
 
 ---
 
-### Ejercicio 5 ★★ — Regulación de actitud: Lyapunov y LaSalle
+### <a id="ej5"></a>Ejercicio 5 ★★ — Regulación de actitud: Lyapunov y LaSalle
+
+[Ver la solución →](soluciones.md#ej5)
 
 Con $\dot R = R\Omega^\wedge$, $J\dot\Omega + \Omega\times J\Omega = M$ y $M = -k_Re_R - k_\Omega\Omega$
 ($\Omega_d = 0$):
@@ -113,7 +125,9 @@ d) Simula desde $179°$ y desde $180°$ exactos con $\Omega(0) = 0$. ¿Qué pasa
 
 ---
 
-### Ejercicio 6 ★★ — Seguimiento de actitud: el lazo cerrado
+### <a id="ej6"></a>Ejercicio 6 ★★ — Seguimiento de actitud: el lazo cerrado
+
+[Ver la solución →](soluciones.md#ej6)
 
 a) Con el momento de Lee, Leok y McClamroch (2010) del [§2.3](teoria/02_control_actitud.md#23-seguimiento),
    demuestra que $J\dot e_\Omega = -k_Re_R - k_\Omega e_\Omega$.
@@ -127,7 +141,9 @@ c) Linealiza el lazo cerrado alrededor de $e_R = e_\Omega = 0$ con $J = jI$ y da
 
 ---
 
-### Ejercicio 7 ★★ — Cuadrotor: error de traslación y error de masa
+### <a id="ej7"></a>Ejercicio 7 ★★ — Cuadrotor: error de traslación y error de masa
+
+[Ver la solución →](soluciones.md#ej7)
 
 Con el modelo y el controlador del [§3](teoria/03_cuadrotor.md) ($z$ hacia arriba):
 
@@ -144,7 +160,9 @@ d) Si el controlador usa una masa estimada $\hat m$ y la real es $m$, calcula el
 
 ---
 
-### Ejercicio 8 ★★ — Cuadrotor: derivadas de $R_d$
+### <a id="ej8"></a>Ejercicio 8 ★★ — Cuadrotor: derivadas de $R_d$
+
+[Ver la solución →](soluciones.md#ej8)
 
 a) Para $n = u/\|u\|$, deduce las expresiones de $\dot n$ y $\ddot n$ del [§3.3](teoria/03_cuadrotor.md#33-velocidad-angular-deseada).
    Demuestra que $n\cdot\dot n = 0$.
@@ -157,7 +175,9 @@ c) ¿Por qué el cálculo de $\dot\Omega_d$ necesita la cuarta derivada de $x_d$
 
 ---
 
-### Ejercicio 9 ★★ — Frobenius y el integrador de Brockett
+### <a id="ej9"></a>Ejercicio 9 ★★ — Frobenius y el integrador de Brockett
+
+[Ver la solución →](soluciones.md#ej9)
 
 a) Para $g_1 = (1, 0, y)$ y $g_2 = (0, 1, x)$ en $\mathbb R^3$, demuestra que la distribución es
    involutiva y encuentra una función $h$ con $dh(g_1) = dh(g_2) = 0$.
@@ -172,7 +192,9 @@ c) Demuestra que la forma encadenada de dimensión 3, $\dot z_1 = u_1$, $\dot z_
 
 ---
 
-### Ejercicio 10 ★★ — Filtraciones y vectores de crecimiento
+### <a id="ej10"></a>Ejercicio 10 ★★ — Filtraciones y vectores de crecimiento
+
+[Ver la solución →](soluciones.md#ej10)
 
 a) Calcula a mano el vector de crecimiento del coche $(x, y, \theta, \phi)$ del
    [§5.3](teoria/05_controlabilidad_noholonomos.md#53-cuatro-ejemplos) y el determinante de
@@ -187,7 +209,9 @@ c) ¿Por qué en la forma encadenada los corchetes que contienen $g_2$ dos veces
 
 ---
 
-### Ejercicio 11 ★★ — Transformación a forma encadenada
+### <a id="ej11"></a>Ejercicio 11 ★★ — Transformación a forma encadenada
+
+[Ver la solución →](soluciones.md#ej11)
 
 a) Verifica que el cambio del [§5.4](teoria/05_controlabilidad_noholonomos.md#54-transformación-a-forma-encadenada)
    lleva el uniciclo a forma encadenada, con $u_1 = \omega$ y $u_2 = v - z_3\omega$.
@@ -200,7 +224,9 @@ c) Verifica la transformación del coche a forma encadenada de dimensión 4 y da
 
 ---
 
-### Ejercicio 12 ★ — Base de Philip Hall y fórmula de Witt
+### <a id="ej12"></a>Ejercicio 12 ★ — Base de Philip Hall y fórmula de Witt
+
+[Ver la solución →](soluciones.md#ej12)
 
 a) Construye la base de Philip Hall de dos generadores hasta longitud 4 con las reglas del
    [§5.2](teoria/05_controlabilidad_noholonomos.md#52-base-de-philip-hall).
@@ -214,7 +240,9 @@ d) Para el uniciclo, evalúa todos los elementos de la base hasta longitud 3. ¿
 
 ---
 
-### Ejercicio 13 ★★ — Brockett y la linealización en un equilibrio
+### <a id="ej13"></a>Ejercicio 13 ★★ — Brockett y la linealización en un equilibrio
+
+[Ver la solución →](soluciones.md#ej13)
 
 a) Demuestra que la condición de Brockett falla para el uniciclo en $q_0 = 0$.
 
@@ -230,7 +258,9 @@ d) El integrador de Brockett tiene el mismo problema. ¿Por qué no contradice e
 
 ---
 
-### Ejercicio 14 ★★ — Dinámica del error del uniciclo y Lyapunov de Kanayama
+### <a id="ej14"></a>Ejercicio 14 ★★ — Dinámica del error del uniciclo y Lyapunov de Kanayama
+
+[Ver la solución →](soluciones.md#ej14)
 
 a) Con $\dot X = Xu^\wedge$, $\dot X_d = X_du_d^\wedge$ y $E = X^{-1}X_d$, demuestra
    $\dot E = -u^\wedge E + Eu_d^\wedge$.
@@ -244,7 +274,9 @@ d) Demuestra que, si $V(0) < 2/k_y$, $|\theta_e(t)| < \pi$ para todo $t$.
 
 ---
 
-### Ejercicio 15 ★★★ — Puente: el corchete dentro de la matriz de controlabilidad
+### <a id="ej15"></a>Ejercicio 15 ★★★ — Puente: el corchete dentro de la matriz de controlabilidad
+
+[Ver la solución →](soluciones.md#ej15)
 
 Este ejercicio retoma el ejercicio 15 de la Fase 3.
 
@@ -262,3 +294,7 @@ d) Linealiza la ley de Kanayama en una recta ($\omega_d = 0$) y demuestra que el
 e) En la Fase 3, el error de estimación entre dos copias del uniciclo con la misma entrada cumplía
    $\dot\xi = -\mathrm{ad}_u\xi$ exactamente. Compara: ¿qué papel juega $-\mathrm{ad}$ en cada caso,
    qué se pide (observabilidad o controlabilidad) y de dónde sale cada propiedad?
+
+---
+
+[Índice de la fase](teoria.md) · [Soluciones →](soluciones.md)

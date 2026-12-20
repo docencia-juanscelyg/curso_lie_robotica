@@ -1,5 +1,7 @@
 # Fase 2 — Soluciones
 
+[← Ejercicios](ejercicios.md) · [Índice de la fase](teoria.md)
+
 > **Convenciones:** las de la Fase 1 (Solà et al., 2018; perturbación por la derecha). Twists y
 > ejes de tornillo $\mathcal V = (v,\omega)$, $\mathcal S = (v,\omega)$; wrenches $\mathcal F = (f,m)$.
 > $T = T_{sb}$, $E_i = \mathrm{Exp}(\mathcal S_i\theta_i)$. En el orden $(v,\omega)$,
@@ -16,7 +18,9 @@ propias pruebas en [`tests/test_poe.py`](../tests/test_poe.py).
 
 ---
 
-## Ejercicio 1 — Twists de un movimiento de carrusel
+## <a id="ej1"></a>Ejercicio 1 — Twists de un movimiento de carrusel
+
+[← Ver el enunciado](ejercicios.md#ej1)
 
 Escribimos $T = (R, p)$ con $R = R_z(\omega t)$ y $p = (\rho\cos\omega t, \rho\sin\omega t, ct)$.
 Entonces $\dot R = R\,(\omega\hat z)^\wedge = (\omega\hat z)^\wedge R$ (el eje $\hat z$ es fijo por
@@ -60,7 +64,9 @@ propios ejes: tangencial $\rho\omega$ más vertical $c$.
 
 ---
 
-## Ejercicio 2 — Ejes de tornillo y su lectura inversa
+## <a id="ej2"></a>Ejercicio 2 — Ejes de tornillo y su lectura inversa
+
+[← Ver el enunciado](ejercicios.md#ej2)
 
 **a)** $-\hat s\times(q + \lambda\hat s) = -\hat s\times q - \lambda\,\hat s\times\hat s = -\hat s\times q$.
 El eje depende de la recta, no del punto elegido en ella.
@@ -93,7 +99,9 @@ $\lambda = 0$. Por tanto $q$ es el pie de la perpendicular desde el origen.
 
 ---
 
-## Ejercicio 3 — PoE de un brazo plano 2R
+## <a id="ej3"></a>Ejercicio 3 — PoE de un brazo plano 2R
+
+[← Ver el enunciado](ejercicios.md#ej3)
 
 **a)** $M = \begin{bmatrix}I & (L_1+L_2, 0, 0)^\top\\0&1\end{bmatrix}$. Para una rotación de eje
 $\hat z$ por $q$, $\mathcal S = (-\hat z\times q, \hat z)$:
@@ -129,7 +137,9 @@ $(-L_2,0,0)$ del marco $\{b\}$, y $-\hat z\times(-L,0,0) = (0, L, 0)$.
 
 ---
 
-## Ejercicio 4 — La exponencial de un tornillo
+## <a id="ej4"></a>Ejercicio 4 — La exponencial de un tornillo
+
+[← Ver el enunciado](ejercicios.md#ej4)
 
 **a)** Con $\phi = \theta\hat s$, la serie es $V(\phi) = \sum_{k\ge0}\frac{(\phi^\wedge)^k}{(k+1)!}$. Entonces
 
@@ -170,7 +180,9 @@ $2\pi h$ por vuelta (si $h = 0$, una circunferencia).
 
 ---
 
-## Ejercicio 5 — Teorema de Chasles en el plano y en el espacio
+## <a id="ej5"></a>Ejercicio 5 — Teorema de Chasles en el plano y en el espacio
+
+[← Ver el enunciado](ejercicios.md#ej5)
 
 **a) Plano.** El punto fijo cumple $(I-R)c = t$. Como
 $\det(I - R) = (1-\cos\varphi)^2 + \sin^2\varphi = 2(1-\cos\varphi)$, la matriz es invertible
@@ -211,7 +223,9 @@ de ella.
 
 ---
 
-## Ejercicio 6 — Wrenches: cambio de marco, eje central y reciprocidad
+## <a id="ej6"></a>Ejercicio 6 — Wrenches: cambio de marco, eje central y reciprocidad
+
+[← Ver el enunciado](ejercicios.md#ej6)
 
 **a)** La potencia no depende del marco: $\mathcal V_a^\top\mathcal F_a = \mathcal V_b^\top\mathcal F_b$
 para todo twist. Con $\mathcal V_a = \mathrm{Ad}_{T_{ab}}\mathcal V_b$,
@@ -266,7 +280,9 @@ recíprocos forman un subespacio de dimensión 5.
 
 ---
 
-## Ejercicio 7 — Robot SCARA: PoE y jacobiano espacial
+## <a id="ej7"></a>Ejercicio 7 — Robot SCARA: PoE y jacobiano espacial
+
+[← Ver el enunciado](ejercicios.md#ej7)
 
 **a)** $M = \begin{bmatrix}I & (L_1+L_2, 0, h_0)^\top\\0&1\end{bmatrix}$ y
 
@@ -311,7 +327,9 @@ $-L_1c_1\dot\theta_2 - x_2\dot\theta_4$ y la $z$, $\dot\theta_3$.
 
 ---
 
-## Ejercicio 8 — De Denavit–Hartenberg a PoE
+## <a id="ej8"></a>Ejercicio 8 — De Denavit–Hartenberg a PoE
+
+[← Ver el enunciado](ejercicios.md#ej8)
 
 **a)** Sea $C_i = \mathrm{Trans}_z(d_i)\mathrm{Trans}_x(a_i)\mathrm{Rot}_x(\alpha_i)$, constante, y
 $F_k = C_1\cdots C_k$ ($F_0 = I$). Con $\mathrm{Rot}_z(\theta) = \mathrm{Exp}(E_6\theta)$,
@@ -350,7 +368,9 @@ simbólicamente para los ángulos y numéricamente para $(d_1, a_2, a_3)$.
 
 ---
 
-## Ejercicio 9 — Jacobianos del 2R: espacial, del cuerpo y singularidades
+## <a id="ej9"></a>Ejercicio 9 — Jacobianos del 2R: espacial, del cuerpo y singularidades
+
+[← Ver el enunciado](ejercicios.md#ej9)
 
 **a)** Espacial: $J_{s,1} = \mathcal S_1$ y $J_{s,2}$ es el eje 2 desplazado por $\theta_1$, que pasa
 por $(L_1c_1, L_1s_1)$:
@@ -394,7 +414,9 @@ y da $(\partial_iT\,T^{-1})^\vee = J_{s,i}$. El test lo comprueba con diferencia
 
 ---
 
-## Ejercicio 10 — Estática y elipses en el 2R
+## <a id="ej10"></a>Ejercicio 10 — Estática y elipses en el 2R
+
+[← Ver el enunciado](ejercicios.md#ej10)
 
 **a)** Una fuerza $f$ aplicada en la punta $p$, sin momento respecto a $p$, tiene en $\{s\}$
 momento $p\times f$ respecto al origen: $\mathcal F_s = (f, p\times f)$. Entonces
@@ -428,7 +450,9 @@ $J_vJ_v^\top = \begin{bmatrix}2&-1\\-1&1\end{bmatrix}$, con autovalores $\frac{3
 
 ---
 
-## Ejercicio 11 — La derivada del jacobiano y la aceleración
+## <a id="ej11"></a>Ejercicio 11 — La derivada del jacobiano y la aceleración
+
+[← Ver el enunciado](ejercicios.md#ej11)
 
 **a)** Sea $P = E_1\cdots E_{j-1}$, de modo que $J_{s,j}^\wedge = P\mathcal S_j^\wedge P^{-1}$. Si
 $i\ge j$, $P$ no depende de $\theta_i$ y la derivada es nula. Si $i<j$, escribimos $P = AE_iB$ con
@@ -467,7 +491,9 @@ coincide con la segunda derivada de $p = (L_1c_1 + L_2c_{12},\ L_1s_1 + L_2s_{12
 
 ---
 
-## Ejercicio 12 — Newton en el grupo y convergencia cuadrática
+## <a id="ej12"></a>Ejercicio 12 — Newton en el grupo y convergencia cuadrática
+
+[← Ver el enunciado](ejercicios.md#ej12)
 
 **a)** Perturbamos $T$ por la derecha: $T\oplus\delta = T\,\mathrm{Exp}(\delta)$. Entonces
 $r(\delta) = \mathrm{Log}(\mathrm{Exp}(-\delta)\,T^{-1}T_d) = \mathrm{Log}(\mathrm{Exp}(-\delta)\mathrm{Exp}(r))$.
@@ -516,7 +542,9 @@ y $\partial r/\partial\theta$ coincide con las diferencias finitas.
 
 ---
 
-## Ejercicio 13 — Puente: Maurer–Cartan como condición de integrabilidad
+## <a id="ej13"></a>Ejercicio 13 — Puente: Maurer–Cartan como condición de integrabilidad
+
+[← Ver el enunciado](ejercicios.md#ej13)
 
 **a)** *Con el ejercicio 11:* si $i<j$, $\partial_iJ_{s,j} = [J_{s,i},J_{s,j}]$ y
 $\partial_jJ_{s,i} = 0$. Si $i>j$, $\partial_iJ_{s,j} = 0$ y
@@ -591,3 +619,7 @@ La frontera entre holónomo y no holónomo es exactamente si se cumple o no la c
 Maurer–Cartan/involutividad.
 
 **Verificación:** `test_ej13_maurer_cartan_espacial_y_cuerpo`, `test_ej13_contraejemplo_no_integrable`.
+
+---
+
+[← Ejercicios](ejercicios.md) · [Índice de la fase](teoria.md)

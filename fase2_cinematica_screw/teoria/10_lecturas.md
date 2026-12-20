@@ -1,6 +1,6 @@
 # 10. Lecturas
 
-[← 9. Formulario](09_formulario.md) · [Índice](../teoria.md)
+[← 9. Formulario](09_formulario.md) · [Índice](../teoria.md) · [Fase 3 · 0. Estimar en un grupo de Lie →](../../fase3_localizacion/teoria/00_estimar_en_grupos.md)
 
 > **Fase 2 · Cinemática y screw theory.** Twists $\mathcal V = (v, \omega)$ y ejes de tornillo $\mathcal S = (v, \omega)$, traslación primero, como $\tau = (\rho, \theta)$ de $SE(3)$; wrenches $\mathcal F = (f, m)$. Lynch & Park usan $(\omega, v)$ y $(m, f)$. [Convenciones completas](../teoria.md#convenciones).
 
@@ -36,4 +36,4 @@ Las referencias completas están en [bibliografia/BIBLIOGRAFIA.md](../../bibliog
 
 ---
 
-[← 9. Formulario](09_formulario.md) · [Índice](../teoria.md)
+[← 9. Formulario](09_formulario.md) · [Índice](../teoria.md) · [Fase 3 · 0. Estimar en un grupo de Lie →](../../fase3_localizacion/teoria/00_estimar_en_grupos.md)

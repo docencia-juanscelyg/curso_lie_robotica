@@ -1,5 +1,7 @@
 # Fase 3 — Soluciones
 
+[← Ejercicios](ejercicios.md) · [Índice de la fase](teoria.md)
+
 > **Convenciones:** las de la Fase 1 (Solà et al., 2018): $X\oplus\delta = X\,\mathrm{Exp}(\delta)$.
 > $SE(2)$: $\tau = (\rho_x,\rho_y,\theta)$, $\mathrm{Ad}_{(R,t)} = \begin{bmatrix}R & -Et\\0&1\end{bmatrix}$,
 > $\mathrm{ad}_{(\rho,\theta)} = \begin{bmatrix}\theta E & -E\rho\\0&0\end{bmatrix}$, con $E = [1]_\times$.
@@ -23,7 +25,9 @@ $$
 
 ---
 
-## Ejercicio 1 — Gaussiana concentrada a la derecha y a la izquierda
+## <a id="ej1"></a>Ejercicio 1 — Gaussiana concentrada a la derecha y a la izquierda
+
+[← Ver el enunciado](ejercicios.md#ej1)
 
 **a)** Insertando $\hat X^{-1}\hat X$,
 
@@ -57,7 +61,9 @@ grandes) y `test_ej1_covarianza_global_y_brazo` (brazo $(t_y,-t_x)$ y Monte Carl
 
 ---
 
-## Ejercicio 2 — Jacobianos de observación en $SE(2)$
+## <a id="ej2"></a>Ejercicio 2 — Jacobianos de observación en $SE(2)$
+
+[← Ver el enunciado](ejercicios.md#ej2)
 
 **a)** *Desarrollo directo.* $h(\hat X\,\mathrm{Exp}(\delta)) = \mathrm{Exp}(-\delta)\,\hat X^{-1}\cdot\ell = \mathrm{Exp}(-\delta)\cdot\hat y$.
 A primer orden, $\mathrm{Exp}(-\delta)\approx I - \delta^\wedge$, que actúa sobre un punto como
@@ -97,7 +103,9 @@ la relación del apartado c).
 
 ---
 
-## Ejercicio 3 — El NEES y la distribución $\chi^2$
+## <a id="ej3"></a>Ejercicio 3 — El NEES y la distribución $\chi^2$
+
+[← Ver el enunciado](ejercicios.md#ej3)
 
 **a)** Sea $P = LL^\top$ (Cholesky) y $w = L^{-1}e$. Entonces $w\sim\mathcal N(0, I)$ y
 $\epsilon = e^\top L^{-\top}L^{-1}e = \|w\|^2 = \sum_iw_i^2$, suma de $n$ cuadrados de normales
@@ -125,7 +133,9 @@ en el segundo.
 
 ---
 
-## Ejercicio 4 — El reset de la covarianza
+## <a id="ej4"></a>Ejercicio 4 — El reset de la covarianza
+
+[← Ver el enunciado](ejercicios.md#ej4)
 
 **a)** Escribimos $\delta = \hat\delta + \varepsilon$, con $\varepsilon\sim\mathcal N(0, P^+)$. Por la
 definición de $J_r$,
@@ -161,7 +171,9 @@ $J_rPJ_r^\top$ que de $P$).
 
 ---
 
-## Ejercicio 5 — Sistemas afines en el grupo
+## <a id="ej5"></a>Ejercicio 5 — Sistemas afines en el grupo
+
+[← Ver el enunciado](ejercicios.md#ej5)
 
 **a)** Para $f(X) = Xu^\wedge$, $f(I) = u^\wedge$ y
 
@@ -217,7 +229,9 @@ distintas.
 
 ---
 
-## Ejercicio 6 — ESKF y RIEKF son equivalentes en localización
+## <a id="ej6"></a>Ejercicio 6 — ESKF y RIEKF son equivalentes en localización
+
+[← Ver el enunciado](ejercicios.md#ej6)
 
 **a)** Del ESKF, $P_\delta' = FP_\delta F^\top + J_r(u)QJ_r(u)^\top$, con
 $F = \mathrm{Ad}_{\mathrm{Exp}(u)}^{-1}$. Como $\hat X_{k+1} = \hat X\,\mathrm{Exp}(u)$,
@@ -279,7 +293,9 @@ jacobianos y un ciclo completo). En [`test_estimacion.py`](../tests/test_estimac
 
 ---
 
-## Ejercicio 7 — Dinámica del error en tiempo discreto
+## <a id="ej7"></a>Ejercicio 7 — Dinámica del error en tiempo discreto
+
+[← Ver el enunciado](ejercicios.md#ej7)
 
 **a)** Como $\Phi$ es un homomorfismo, $\Phi(X)\Phi(\hat X)^{-1} = \Phi(X\hat X^{-1})$, y
 
@@ -310,7 +326,9 @@ tamaño 1, por los dos lados) y `test_ej7_odometria`.
 
 ---
 
-## Ejercicio 8 — La propiedad log-lineal
+## <a id="ej8"></a>Ejercicio 8 — La propiedad log-lineal
+
+[← Ver el enunciado](ejercicios.md#ej8)
 
 **a)** Para $g = g^R$, usando la propiedad afín de $f$,
 
@@ -358,7 +376,9 @@ flujo con RK4 y $\Psi_t(\mathrm{Exp}\,\xi) = \mathrm{Exp}(e^{tA}\xi)$ con la $A^
 
 ---
 
-## Ejercicio 9 — RIEKF-SLAM: observación, observabilidad e inicialización
+## <a id="ej9"></a>Ejercicio 9 — RIEKF-SLAM: observación, observabilidad e inicialización
+
+[← Ver el enunciado](ejercicios.md#ej9)
 
 **a)** Con la misma $\tilde U$ para $X$ y $\hat X$,
 $\eta^R_{k+1} = X\tilde U\tilde U^{-1}\hat X^{-1} = \eta^R_k$: $F = I$, como en el ejercicio 7 con
@@ -404,7 +424,9 @@ por diferencias finitas y $H_iu = 0$) y `test_ej9_inicializacion_landmark`.
 
 ---
 
-## Ejercicio 10 — Por qué el reset rompe la consistencia en SLAM
+## <a id="ej10"></a>Ejercicio 10 — Por qué el reset rompe la consistencia en SLAM
+
+[← Ver el enunciado](ejercicios.md#ej10)
 
 **a)** En la corrección, la forma de información del filtro de Kalman es
 $P_+^{-1} = P^{-1} + H^\top N^{-1}H$. Para $u\in U$, $Hu = 0$, así que
@@ -453,7 +475,9 @@ información sobre el rumbo global acaba siendo unas 80 veces la inicial; sin re
 
 ---
 
-## Ejercicio 11 — Pose graph: jacobianos y libertad de gauge
+## <a id="ej11"></a>Ejercicio 11 — Pose graph: jacobianos y libertad de gauge
+
+[← Ver el enunciado](ejercicios.md#ej11)
 
 **a)** Respecto a $X_j$: $Z^{-1}X_i^{-1}X_j\mathrm{Exp}(\delta) = \mathrm{Exp}(r)\mathrm{Exp}(\delta)$ y
 $\mathrm{Log}(\mathrm{Exp}(r)\mathrm{Exp}(\delta))\approx r + J_r^{-1}(r)\delta$. Respecto a $X_i$:
@@ -486,7 +510,9 @@ finitas, en $SE(2)$ y $SE_2(3)$, y el núcleo de $H$ de dimensión 3).
 
 ---
 
-## Ejercicio 12 — $SE_2(3)$: exponencial, adjunta y el paso de integración
+## <a id="ej12"></a>Ejercicio 12 — $SE_2(3)$: exponencial, adjunta y el paso de integración
+
+[← Ver el enunciado](ejercicios.md#ej12)
 
 **a)** Con $\tau^\wedge = \begin{bmatrix}\theta^\wedge & \nu & \rho\\0&0&0\\0&0&0\end{bmatrix}$, para $n\ge1$,
 
@@ -538,7 +564,9 @@ Por inducción se obtiene la fórmula general de [§10.2](teoria/10_preintegraci
 
 ---
 
-## Ejercicio 13 — Preintegración: covarianza y jacobiano del sesgo
+## <a id="ej13"></a>Ejercicio 13 — Preintegración: covarianza y jacobiano del sesgo
+
+[← Ver el enunciado](ejercicios.md#ej13)
 
 **a)** Rotación: $\mathrm{Exp}((\omega + \eta_g)\Delta t)\approx\mathrm{Exp}(\omega\Delta t)\,\mathrm{Exp}(J_r(\omega\Delta t)\eta_g\Delta t)$.
 Traslaciones: a primer orden,
@@ -592,7 +620,9 @@ finitas).
 
 ---
 
-## Ejercicio 14 — Lyapunov del filtro complementario
+## <a id="ej14"></a>Ejercicio 14 — Lyapunov del filtro complementario
+
+[← Ver el enunciado](ejercicios.md#ej14)
 
 **a)** Separamos $M = P_s(M) + P_a(M)$. La traza de una antisimétrica por una simétrica es nula, así
 que $\mathrm{tr}(a^\wedge M) = \mathrm{tr}(a^\wedge b^\wedge)$ con $b^\wedge = P_a(M)$. Como
@@ -636,7 +666,9 @@ $\omega = \mathrm{vex}(P_a(\hat R^\top R)) = \mathrm{vex}(P_a(\tilde R))$, la de
 
 ---
 
-## Ejercicio 15 — Puente: el uniciclo, no linealizable pero con error lineal
+## <a id="ej15"></a>Ejercicio 15 — Puente: el uniciclo, no linealizable pero con error lineal
+
+[← Ver el enunciado](ejercicios.md#ej15)
 
 **a)** $\frac{\partial g_2}{\partial x} = 0$ y la única columna no nula de $\frac{\partial g_1}{\partial x}$ es la de
 $\theta$, $(-\sin\theta, \cos\theta, 0)$. Por tanto
@@ -692,3 +724,7 @@ se lo impide al error.
 **Verificación:** `test_ej15_corchete_y_ad` (SymPy para el corchete y el determinante; NumPy para
 $\mathrm{ad}$) y `test_ej15_error_coordenadas_no_autonomo` (en coordenadas, la derivada del error
 depende de $\hat x$; en el grupo, $\dot\xi = -\mathrm{ad}_u\xi$ para cualquier $\hat X$).
+
+---
+
+[← Ejercicios](ejercicios.md) · [Índice de la fase](teoria.md)

@@ -1,6 +1,6 @@
 # 0. De los grupos de Lie a la cinemática
 
-[Índice](../teoria.md) · [1. Twists: la velocidad de un sólido rígido →](01_twists.md)
+[← Fase 1 · 14. Lecturas](../../fase1_grupos_de_lie/teoria/14_lecturas.md) · [Índice](../teoria.md) · [1. Twists: la velocidad de un sólido rígido →](01_twists.md)
 
 > **Fase 2 · Cinemática y screw theory.** Twists $\mathcal V = (v, \omega)$ y ejes de tornillo $\mathcal S = (v, \omega)$, traslación primero, como $\tau = (\rho, \theta)$ de $SE(3)$; wrenches $\mathcal F = (f, m)$. Lynch & Park usan $(\omega, v)$ y $(m, f)$. [Convenciones completas](../teoria.md#convenciones).
 
@@ -82,4 +82,4 @@ espacial está en el tangente global; uno del cuerpo, en el tangente local de $T
 
 ---
 
-[Índice](../teoria.md) · [1. Twists: la velocidad de un sólido rígido →](01_twists.md)
+[← Fase 1 · 14. Lecturas](../../fase1_grupos_de_lie/teoria/14_lecturas.md) · [Índice](../teoria.md) · [1. Twists: la velocidad de un sólido rígido →](01_twists.md)
