@@ -1,0 +1,30 @@
+# Entorno del curso con pip (Python >= 3.11).
+# manif (manifpy) no está en PyPI: pip lo compila desde su repositorio de GitHub.
+# Antes hace falta un compilador de C++ y Eigen 3 (CMake lo descarga pip):
+#   Ubuntu/Debian: sudo apt install build-essential libeigen3-dev
+#   macOS:         xcode-select --install && brew install eigen
+
+# Núcleo numérico y simbólico
+numpy>=2.0
+scipy>=1.13
+matplotlib>=3.9
+sympy>=1.13
+
+# Validación contra librerías de grupos de Lie
+manifpy @ git+https://github.com/artivis/manif.git@0.0.5
+jax>=0.4.30
+jaxlie>=1.4
+
+# Validación de la cinemática PoE (Fase 2): librería oficial de Modern Robotics
+modern_robotics>=1.1
+
+# Tests y notebooks
+pytest>=8.0
+jupyterlab>=4.2
+ipykernel>=6.29
+nbclient>=0.10
+nbformat>=5.10
+
+# Opcional (Fase 3, notebook 06). GTSAM es la librería de factor graphs de Georgia Tech; el curso
+# solo la usa para contrastar el Gauss-Newton escrito a mano. Sin ella, ese test y esa celda se saltan.
+# gtsam>=4.2

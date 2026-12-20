@@ -1,0 +1,94 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "curso_lie_robotica"
+version = "0.1.0"
+description = "Álgebra y Grupos de Lie aplicados a la Localización y Control de Robots: lielib, notebooks y tests del curso."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = [
+    "numpy>=2.0",
+    "scipy>=1.13",
+    "matplotlib>=3.9",
+    "sympy>=1.13",
+]
+
+[project.optional-dependencies]
+# Validación contra librerías externas. manif (manifpy) no está en PyPI: con pip se compila desde
+# GitHub (necesita compilador de C++ y Eigen 3); pixi lo toma de conda-forge (ver [tool.pixi]).
+validacion = [
+    "manifpy @ git+https://github.com/artivis/manif.git@0.0.5",
+    "jax>=0.4.30",
+    "jaxlie>=1.4",
+    "modern_robotics>=1.1",
+]
+gtsam = ["gtsam>=4.2"]
+dev = [
+    "pytest>=8.0",
+    "jupyterlab>=4.2",
+    "ipykernel>=6.29",
+    "nbclient>=0.10",
+    "nbformat>=5.10",
+]
+
+[tool.setuptools]
+packages = ["lielib"]
+
+# ---------------------------------------------------------------------------
+# pytest
+# ---------------------------------------------------------------------------
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = [
+    "manif: tests que comparan con manif (se saltan si manifpy no está instalado)",
+    "jaxlie: tests que comparan con jaxlie (se saltan si jaxlie no está instalado)",
+    "modern_robotics: tests que comparan con la librería de Modern Robotics (Fase 2)",
+    "gtsam: tests que usan GTSAM (opcional, Fase 3)",
+]
+
+# ---------------------------------------------------------------------------
+# pixi: entorno reproducible con manifpy (conda-forge) + resto de dependencias
+# Uso: `pixi install`, `pixi run test`, `pixi run lab`, `pixi run notebooks`
+# ---------------------------------------------------------------------------
+[tool.pixi.workspace]
+channels = ["conda-forge"]
+platforms = ["linux-64", "osx-arm64", "osx-64", "win-64"]
+
+[tool.pixi.dependencies]
+python = "3.12.*"
+numpy = ">=2.0"
+scipy = ">=1.13"
+matplotlib = ">=3.9"
+sympy = ">=1.13"
+manifpy = ">=0.0.5"
+pytest = ">=8.0"
+jupyterlab = ">=4.2"
+ipykernel = ">=6.29"
+nbclient = ">=0.10"
+nbformat = ">=5.10"
+
+[tool.pixi.pypi-dependencies]
+curso_lie_robotica = { path = ".", editable = true }
+jax = ">=0.4.30"
+jaxlie = ">=1.4"
+modern_robotics = ">=1.1"
+
+[tool.pixi.feature.gtsam.dependencies]
+gtsam = ">=4.2"
+
+[tool.pixi.environments]
+default = { solve-group = "default" }
+fase3 = { features = ["gtsam"], solve-group = "default" }
+
+# Aísla el entorno de un posible ROS instalado en el sistema (su PYTHONPATH rompe pytest).
+[tool.pixi.activation.env]
+PYTHONPATH = ""
+
+[tool.pixi.tasks]
+test = "pytest"
+lab = "jupyter lab notebooks"
+notebooks = "jupyter nbconvert --to notebook --execute --inplace notebooks/*.ipynb"

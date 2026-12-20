@@ -1,0 +1,52 @@
+# --- Entornos -----------------------------------------------------------------
+# pixi: el entorno (.pixi/, ~2 GB) se reconstruye con `pixi install`.
+# pixi.lock SÍ se sube: fija las versiones exactas del entorno.
+.pixi/
+# pip + venv
+.venv/
+venv/
+env/
+
+# --- Python --------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# --- Tests y herramientas -------------------------------------------------------
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.coverage
+.coverage.*
+htmlcov/
+
+# --- Jupyter ---------------------------------------------------------------------
+# Los .ipynb se suben CON sus salidas (son el material del curso);
+# solo se ignoran los archivos auxiliares que crea JupyterLab.
+.ipynb_checkpoints/
+.virtual_documents/
+.jupyter_ystore.db
+
+# --- Figuras ----------------------------------------------------------------------
+# El original de cada figura es el SVG de figuras/; las copias PNG de revisión
+# (generar_figuras.py --png DIR) no se suben si se guardan dentro de figuras/.
+fase*/figuras/**/*.png
+
+# --- Material con copyright -------------------------------------------------------
+# Solo se enlazan las referencias (ver bibliografia/BIBLIOGRAFIA.md); nunca se suben PDFs.
+*.pdf
+
+# --- Secretos y configuración local -----------------------------------------------
+.env
+.env.*
+
+# --- Editores y sistema operativo ---------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
